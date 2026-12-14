@@ -5560,27 +5560,132 @@
     },
     {
       "source_id": "S200",
-      "title": "Update: Offline smoke-test update candidate",
+      "title": "Update: Watched page update candidate: OWASP GenAI Security Project docs_page",
       "type": "update_candidate",
-      "object_id": "63c9cbaed1d60dbe7ce18b48",
-      "local_path": "data/updates/pending_updates.json#63c9cbaed1d60dbe7ce18b48",
+      "object_id": "d22ed58f915a7821eadf9467",
+      "local_path": "data/updates/pending_updates.json#d22ed58f915a7821eadf9467",
       "url": "https://genai.owasp.org/ai-security-solutions-landscape/",
       "tags": [
+        "ASI01",
+        "ASI02",
+        "ASI05",
         "update_intelligence"
       ],
-      "text": "Update intelligence record. Title: Offline smoke-test update candidate. Vendor: OWASP GenAI Security Project. Priority: low. ASI: . Features: . Summary: This synthetic candidate validates the update pipeline without network access. It should not be merged as evidence.",
+      "text": "Update intelligence record. Title: Watched page update candidate: OWASP GenAI Security Project docs_page. Vendor: OWASP GenAI Security Project. Priority: critical. ASI: ASI01; ASI02; ASI05. Features: code_execution_security; red_team; roadmap; tool_security. Summary: Solutions Directory - OWASP Gen AI Security Project Skip to content Join us in London, Black Hat Week on 12/9/2026 – Agentic AI Security Summit Europe 2026 | Register Now! GETTING STARTED Introduction MEETINGS CONTRIBUTING EVENTS GLOSSARY RESOURCES All LLM TOP 10 LLM Top 10 for 2026 LLM TOP 10 FOR 2025 LLM TOP 10 FOR 2023/24 AGENTIC TOP 10 AGENTIC TOP 10 2026 CHEAT SHEETS WHITEPAPERS TOOLS LEARNING VIDEOS SOLUTIONS DIRECTORY ROADMAP NEWSLETTER PROJECT INITIATIVES Top 10 for LLM and GenAI AGENTIC SECURITY AI Bill of Materials Ai Data Security AI Security Governance AI Security Solutions AI Threat Intel & Resp AI Red Teaming BLOG ABOUT Mission and Charter Governance LEADERSHIP INDUSTRY RECOGNITION CONTRIBUTORS SPONSORS SUPPORTERS SPONSORSHIP NEWSROOM CONTACT BRANDING GEN AI SECURITY Solution landscape AI Security Landscape – Solutions Directory The landscape directory includes traditional and emerging security controls addressing Generative AI, Agentic and AI Red Teaming. It is not a comprehensive list or an endorsement but a community resource of open source and proprietary solutions. Submit an Entry Search Simple Search content Clear Learn More about the AI Solutions Landscape Initiative Filters: Simple Sort Sort content By Solution (A-Z) By Solution (Z-A) LLMTop10 2025 Select content LLM Risks 2023 LLM01:25 (59) LLM02:25 (53) LLM06:25 (49) LLM07:25 (47) LLM03:25 (38) LLM04:25 (38) LLM05:25 (38) LLM09:25 (37) LLM10:25 (36) LLM08:25 (35) LLMTop10 2023 Select content LLM Risks",
       "metadata": {
-        "id": "63c9cbaed1d60dbe7ce18b48",
+        "id": "d22ed58f915a7821eadf9467",
         "vendor_id": "owasp-genai",
         "vendor_name": "OWASP GenAI Security Project",
         "source_type": "docs_page",
         "source_url": "https://genai.owasp.org/ai-security-solutions-landscape/",
-        "title": "Offline smoke-test update candidate",
-        "summary": "This synthetic candidate validates the update pipeline without network access. It should not be merged as evidence.",
+        "title": "Watched page update candidate: OWASP GenAI Security Project docs_page",
+        "summary": "Solutions Directory - OWASP Gen AI Security Project Skip to content Join us in London, Black Hat Week on 12/9/2026 – Agentic AI Security Summit Europe 2026 | Register Now! GETTING STARTED Introduction MEETINGS CONTRIBUTING EVENTS GLOSSARY RESOURCES All LLM TOP 10 LLM Top 10 for 2026 LLM TOP 10 FOR 2025 LLM TOP 10 FOR 2023/24 AGENTIC TOP 10 AGENTIC TOP 10 2026 CHEAT SHEETS WHITEPAPERS TOOLS LEARNING VIDEOS SOLUTIONS DIRECTORY ROADMAP NEWSLETTER PROJECT INITIATIVES Top 10 for LLM and GenAI AGENTIC SECURITY AI Bill of Materials Ai Data Security AI Security Governance AI Security Solutions AI Threat Intel & Resp AI Red Teaming BLOG ABOUT Mission and Charter Governance LEADERSHIP INDUSTRY RECOGNITION CONTRIBUTORS SPONSORS SUPPORTERS SPONSORSHIP NEWSROOM CONTACT BRANDING GEN AI SECURITY Solution landscape AI Security Landscape – Solutions Directory The landscape directory includes traditional and emerging security controls addressing Generative AI, Agentic and AI Red Teaming. It is not a comprehensive list or an endorsement but a community resource of open source and proprietary solutions. Submit an Entry Search Simple Search content Clear Learn More about the AI Solutions Landscape Initiative Filters: Simple Sort Sort content By Solution (A-Z) By Solution (Z-A) LLMTop10 2025 Select content LLM Risks 2023 LLM01:25 (59) LLM02:25 (53) LLM06:25 (49) LLM07:25 (47) LLM03:25 (38) LLM04:25 (38) LLM05:25 (38) LLM09:25 (37) LLM10:25 (36) LLM08:25 (35) LLMTop10 2023 Select content LLM Risks ",
         "url": "https://genai.owasp.org/ai-security-solutions-landscape/",
-        "published_at": "2026-05-21T08:27:48Z",
-        "detected_at": "2026-05-21T08:27:48Z",
-        "matched_watch_terms": [],
+        "published_at": "2026-12-14T18:54:29Z",
+        "detected_at": "2026-12-14T18:54:29Z",
+        "matched_watch_terms": [
+          "Solutions Landscape",
+          "Agentic"
+        ],
+        "candidate_features": [
+          "code_execution_security",
+          "red_team",
+          "roadmap",
+          "tool_security"
+        ],
+        "candidate_asi": [
+          "ASI01",
+          "ASI02",
+          "ASI05"
+        ],
+        "candidate_lifecycle_stages": [
+          "deploy",
+          "develop_experiment",
+          "govern",
+          "operate",
+          "test_evaluate"
+        ],
+        "priority": "critical",
+        "status": "needs_review"
+      }
+    },
+    {
+      "source_id": "S201",
+      "title": "Update: Watched page update candidate: OWASP GenAI Security Project docs_page",
+      "type": "update_candidate",
+      "object_id": "56caf9ff3c84cf6183b9e125",
+      "local_path": "data/updates/pending_updates.json#56caf9ff3c84cf6183b9e125",
+      "url": "https://genai.owasp.org/initiatives/agentic-security-initiative/",
+      "tags": [
+        "ASI01",
+        "ASI02",
+        "ASI05",
+        "update_intelligence"
+      ],
+      "text": "Update intelligence record. Title: Watched page update candidate: OWASP GenAI Security Project docs_page. Vendor: OWASP GenAI Security Project. Priority: critical. ASI: ASI01; ASI02; ASI05. Features: code_execution_security; red_team; roadmap; tool_security. Summary: Agentic Security Initiative - OWASP Gen AI Security Project Skip to content Join us in London, Black Hat Week on 12/9/2026 – Agentic AI Security Summit Europe 2026 | Register Now! GETTING STARTED Introduction MEETINGS CONTRIBUTING EVENTS GLOSSARY RESOURCES All LLM TOP 10 LLM Top 10 for 2026 LLM TOP 10 FOR 2025 LLM TOP 10 FOR 2023/24 AGENTIC TOP 10 AGENTIC TOP 10 2026 CHEAT SHEETS WHITEPAPERS TOOLS LEARNING VIDEOS SOLUTIONS DIRECTORY ROADMAP NEWSLETTER PROJECT INITIATIVES Top 10 for LLM and GenAI AGENTIC SECURITY AI Bill of Materials Ai Data Security AI Security Governance AI Security Solutions AI Threat Intel & Resp AI Red Teaming BLOG ABOUT Mission and Charter Governance LEADERSHIP INDUSTRY RECOGNITION CONTRIBUTORS SPONSORS SUPPORTERS SPONSORSHIP NEWSROOM CONTACT BRANDING GEN AI SECURITY Initiatives Agentic AI Security Initiative Securing autonomous agents and multi-step AI workflows The Agentic Security Research Initiative explores the emerging security implications of agentic systems, particularly those utilizing advanced frameworks (e.g., LangGraph, AutoGPT, CrewAI) and novel capabilities like Llama 3’s agentic features. Join the Initiative Resource Links: #team-genai-agentic-security-initiative Github Initiative Charter What’s New Resources Learning Videos Blog Securing Agentic Applications V2 Securing Agentic Applications V2: A Builder & Defender’s Guide from the OWASP GenAI Security Project provides practical, actionable guidance for designing, developing, deploying, a",
+      "metadata": {
+        "id": "56caf9ff3c84cf6183b9e125",
+        "vendor_id": "owasp-genai",
+        "vendor_name": "OWASP GenAI Security Project",
+        "source_type": "docs_page",
+        "source_url": "https://genai.owasp.org/initiatives/agentic-security-initiative/",
+        "title": "Watched page update candidate: OWASP GenAI Security Project docs_page",
+        "summary": "Agentic Security Initiative - OWASP Gen AI Security Project Skip to content Join us in London, Black Hat Week on 12/9/2026 – Agentic AI Security Summit Europe 2026 | Register Now! GETTING STARTED Introduction MEETINGS CONTRIBUTING EVENTS GLOSSARY RESOURCES All LLM TOP 10 LLM Top 10 for 2026 LLM TOP 10 FOR 2025 LLM TOP 10 FOR 2023/24 AGENTIC TOP 10 AGENTIC TOP 10 2026 CHEAT SHEETS WHITEPAPERS TOOLS LEARNING VIDEOS SOLUTIONS DIRECTORY ROADMAP NEWSLETTER PROJECT INITIATIVES Top 10 for LLM and GenAI AGENTIC SECURITY AI Bill of Materials Ai Data Security AI Security Governance AI Security Solutions AI Threat Intel & Resp AI Red Teaming BLOG ABOUT Mission and Charter Governance LEADERSHIP INDUSTRY RECOGNITION CONTRIBUTORS SPONSORS SUPPORTERS SPONSORSHIP NEWSROOM CONTACT BRANDING GEN AI SECURITY Initiatives Agentic AI Security Initiative Securing autonomous agents and multi-step AI workflows The Agentic Security Research Initiative explores the emerging security implications of agentic systems, particularly those utilizing advanced frameworks (e.g., LangGraph, AutoGPT, CrewAI) and novel capabilities like Llama 3’s agentic features. Join the Initiative Resource Links: #team-genai-agentic-security-initiative Github Initiative Charter What’s New Resources Learning Videos Blog Securing Agentic Applications V2 Securing Agentic Applications V2: A Builder & Defender’s Guide from the OWASP GenAI Security Project provides practical, actionable guidance for designing, developing, deploying, a",
+        "url": "https://genai.owasp.org/initiatives/agentic-security-initiative/",
+        "published_at": "2026-12-14T18:54:29Z",
+        "detected_at": "2026-12-14T18:54:29Z",
+        "matched_watch_terms": [
+          "Agentic Security Initiative",
+          "Top 10"
+        ],
+        "candidate_features": [
+          "code_execution_security",
+          "red_team",
+          "roadmap",
+          "tool_security"
+        ],
+        "candidate_asi": [
+          "ASI01",
+          "ASI02",
+          "ASI05"
+        ],
+        "candidate_lifecycle_stages": [
+          "deploy",
+          "develop_experiment",
+          "govern",
+          "operate",
+          "test_evaluate"
+        ],
+        "priority": "critical",
+        "status": "needs_review"
+      }
+    },
+    {
+      "source_id": "S202",
+      "title": "Update: Watched page update candidate: OpenAI official_blog",
+      "type": "update_candidate",
+      "object_id": "31263f6aeef32ae072b813aa",
+      "local_path": "data/updates/pending_updates.json#31263f6aeef32ae072b813aa",
+      "url": "https://openai.com/news/",
+      "tags": [
+        "update_intelligence"
+      ],
+      "text": "Update intelligence record. Title: Watched page update candidate: OpenAI official_blog. Vendor: OpenAI. Priority: low. ASI: . Features: . Summary: OpenAI News | OpenAI Skip to main content Research Products Business Developers Company Foundation (opens in a new window) Log in Try ChatGPT (opens in a new window) Research Products Business Developers Company Foundation (opens in a new window) Try ChatGPT (opens in a new window) Login OpenAI All Company Research Product Safety and Alignment Engineering Science Security Intelligence Age Global Affairs AI Adoption Applied AI All Filter Sort Switch cards to show Media Switch cards to hide Media Introducing GPT‑6.3 Astra Product Dec 11, 2026 GPT‑6.3 Astra System Card Publication Dec 11, 2026 (opens in a new window) Reconstructing molecular structures with AI Research Dec 10, 2026 Preventing violence-related harm in ChatGPT Safety and Alignment Dec 9, 2026 How Mazda and OpenAI are rethinking automotive design with Astra AI Adoption Dec 9, 2026 How much water and electricity does AI use? Global Affairs Dec 9, 2026 Scaling a coordinated response to critical vulnerabilities Security Dec 8, 2026 Millennium expands access to OpenAI models and expertise Company Dec 8, 2026 Joint statement from OpenAI and Anthropic on recent advances in cryptography Security Dec 5, 2026 Load more Research Research Index Research Overview Economic Research Latest Advancements GPT-6.3 Astra GPT-6.2 GPT-6.1 Sol GPT-6 Astra Safety Deployment Safety (opens in a new window) Security & Privacy Trust & Transparency Products ChatGPT (opens in a new window) ChatGPT Business (opens in a new window) ChatGPT Enter",
+      "metadata": {
+        "id": "31263f6aeef32ae072b813aa",
+        "vendor_id": "openai",
+        "vendor_name": "OpenAI",
+        "source_type": "official_blog",
+        "source_url": "https://openai.com/news/",
+        "title": "Watched page update candidate: OpenAI official_blog",
+        "summary": "OpenAI News | OpenAI Skip to main content Research Products Business Developers Company Foundation (opens in a new window) Log in Try ChatGPT (opens in a new window) Research Products Business Developers Company Foundation (opens in a new window) Try ChatGPT (opens in a new window) Login OpenAI All Company Research Product Safety and Alignment Engineering Science Security Intelligence Age Global Affairs AI Adoption Applied AI All Filter Sort Switch cards to show Media Switch cards to hide Media Introducing GPT‑6.3 Astra Product Dec 11, 2026 GPT‑6.3 Astra System Card Publication Dec 11, 2026 (opens in a new window) Reconstructing molecular structures with AI Research Dec 10, 2026 Preventing violence-related harm in ChatGPT Safety and Alignment Dec 9, 2026 How Mazda and OpenAI are rethinking automotive design with Astra AI Adoption Dec 9, 2026 How much water and electricity does AI use? Global Affairs Dec 9, 2026 Scaling a coordinated response to critical vulnerabilities Security Dec 8, 2026 Millennium expands access to OpenAI models and expertise Company Dec 8, 2026 Joint statement from OpenAI and Anthropic on recent advances in cryptography Security Dec 5, 2026 Load more Research Research Index Research Overview Economic Research Latest Advancements GPT-6.3 Astra GPT-6.2 GPT-6.1 Sol GPT-6 Astra Safety Deployment Safety (opens in a new window) Security & Privacy Trust & Transparency Products ChatGPT (opens in a new window) ChatGPT Business (opens in a new window) ChatGPT Enter",
+        "url": "https://openai.com/news/",
+        "published_at": "2026-12-14T18:54:29Z",
+        "detected_at": "2026-12-14T18:54:29Z",
+        "matched_watch_terms": [
+          "safety",
+          "security"
+        ],
         "candidate_features": [],
         "candidate_asi": [],
         "candidate_lifecycle_stages": [],
@@ -5589,28 +5694,710 @@
       }
     },
     {
-      "source_id": "S201",
-      "title": "Update: Offline smoke-test update candidate",
-      "type": "triaged_update",
-      "object_id": "63c9cbaed1d60dbe7ce18b48",
-      "local_path": "data/updates/triaged_updates.json#63c9cbaed1d60dbe7ce18b48",
-      "url": "https://genai.owasp.org/ai-security-solutions-landscape/",
+      "source_id": "S203",
+      "title": "Update: Watched page update candidate: OpenAI docs_page",
+      "type": "update_candidate",
+      "object_id": "f3f68bb93d513222ac7c3b9f",
+      "local_path": "data/updates/pending_updates.json#f3f68bb93d513222ac7c3b9f",
+      "url": "https://platform.openai.com/docs/guides/safety-best-practices",
+      "tags": [
+        "ASI02",
+        "ASI05",
+        "update_intelligence"
+      ],
+      "text": "Update intelligence record. Title: Watched page update candidate: OpenAI docs_page. Vendor: OpenAI. Priority: critical. ASI: ASI02; ASI05. Features: code_execution_security; tool_security. Summary: Safety best practices | OpenAI API For the complete documentation index, see llms.txt . Markdown versions of documentation pages are available by appending .md to the page URL. ChatGPT API Dashboard Try ChatGPT Language Loading languages… Theme Theme Home API Overview Get started with the OpenAI API Models Explore models and compare capabilities Agents Build persistent agents on hosted infrastructure Tools Connect models to tools and data Audio & voice Build speech and realtime voice experiences Production Deploy and scale your API integrations Training Build practical skills with guided API training API reference Explore endpoints, parameters, and responses ChatGPT Plugins Extend ChatGPT and Codex Sign in with ChatGPT Apps powered by your user's ChatGPT plan Commerce Build commerce flows in ChatGPT Agent Access Allow verified ChatGPT browser visits to your website Ads Publish and measure ads in ChatGPT Workspace Agents Trigger published ChatGPT workspace agents ChatGPT + Codex user docs Guides and product docs for ChatGPT and Codex Use cases Example workflows and tasks teams can take on with ChatGPT or Codex Docs Use cases Training Resources Resources Showcase Demo apps to get inspired Blog Learnings and experiences from developers Cookbook Notebook examples for building with OpenAI models API playground Try the APIs and explore the code behind each example Learn Docs, videos, and demo apps for building with OpenAI Community Programs, meetups, and support for builders Overvi",
+      "metadata": {
+        "id": "f3f68bb93d513222ac7c3b9f",
+        "vendor_id": "openai",
+        "vendor_name": "OpenAI",
+        "source_type": "docs_page",
+        "source_url": "https://platform.openai.com/docs/guides/safety-best-practices",
+        "title": "Watched page update candidate: OpenAI docs_page",
+        "summary": "Safety best practices | OpenAI API For the complete documentation index, see llms.txt . Markdown versions of documentation pages are available by appending .md to the page URL. ChatGPT API Dashboard Try ChatGPT Language Loading languages… Theme Theme Home API Overview Get started with the OpenAI API Models Explore models and compare capabilities Agents Build persistent agents on hosted infrastructure Tools Connect models to tools and data Audio & voice Build speech and realtime voice experiences Production Deploy and scale your API integrations Training Build practical skills with guided API training API reference Explore endpoints, parameters, and responses ChatGPT Plugins Extend ChatGPT and Codex Sign in with ChatGPT Apps powered by your user's ChatGPT plan Commerce Build commerce flows in ChatGPT Agent Access Allow verified ChatGPT browser visits to your website Ads Publish and measure ads in ChatGPT Workspace Agents Trigger published ChatGPT workspace agents ChatGPT + Codex user docs Guides and product docs for ChatGPT and Codex Use cases Example workflows and tasks teams can take on with ChatGPT or Codex Docs Use cases Training Resources Resources Showcase Demo apps to get inspired Blog Learnings and experiences from developers Cookbook Notebook examples for building with OpenAI models API playground Try the APIs and explore the code behind each example Learn Docs, videos, and demo apps for building with OpenAI Community Programs, meetups, and support for builders Overvi",
+        "url": "https://platform.openai.com/docs/guides/safety-best-practices",
+        "published_at": "2026-12-14T18:54:30Z",
+        "detected_at": "2026-12-14T18:54:30Z",
+        "matched_watch_terms": [
+          "safety"
+        ],
+        "candidate_features": [
+          "code_execution_security",
+          "tool_security"
+        ],
+        "candidate_asi": [
+          "ASI02",
+          "ASI05"
+        ],
+        "candidate_lifecycle_stages": [
+          "deploy",
+          "develop_experiment",
+          "operate",
+          "test_evaluate"
+        ],
+        "priority": "critical",
+        "status": "needs_review"
+      }
+    },
+    {
+      "source_id": "S204",
+      "title": "Update: Watched page update candidate: Anthropic official_blog",
+      "type": "update_candidate",
+      "object_id": "c03e04d0f5b12be1ea523f55",
+      "local_path": "data/updates/pending_updates.json#c03e04d0f5b12be1ea523f55",
+      "url": "https://www.anthropic.com/news",
       "tags": [
         "update_intelligence"
       ],
-      "text": "Update intelligence record. Title: Offline smoke-test update candidate. Vendor: OWASP GenAI Security Project. Priority: low. ASI: . Features: . Summary: This synthetic candidate validates the update pipeline without network access. It should not be merged as evidence.",
+      "text": "Update intelligence record. Title: Watched page update candidate: Anthropic official_blog. Vendor: Anthropic. Priority: high. ASI: . Features: . Summary: Newsroom \\ Anthropic Skip to main content News Research Policy Commitments Company Try Claude News Latest news December 14, 2026 Announcements Nov 9, 2026 Introducing Claude Fable 5.2 and Claude Mythos 5.2 Our most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences. Scaling laws Dec 4, 2026 Measuring model capabilities for pacing the frontier Jared Kaplan shares Anthropic’s pretraining loss curve, and weighs the advantages and drawbacks of using loss to pace frontier AI. Announcements Dec 5, 2026 Joint statement from Anthropic and OpenAI on recent advances in cryptography We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards. Announcements Oct 7, 2026 Introducing Claude Haiku 5.5 Claude Haiku 5.5 is our fastest, most capable small model. Built for high-volume work like summarization, subagents, and browser use. Announcements Sep 22, 2026 Introducing Claude Opus 5.5 Claude Opus 5.5 leads in agentic coding and knowledge work, and costs 40% less to run than Opus 5 on typical workloads. Science Oct 27, 2026 Early progress on accelerating drug development with Claude We're at the start of a major effort to speed up drug development with Claude. Over the past several months, our scientists have engaged",
       "metadata": {
-        "id": "63c9cbaed1d60dbe7ce18b48",
+        "id": "c03e04d0f5b12be1ea523f55",
+        "vendor_id": "anthropic",
+        "vendor_name": "Anthropic",
+        "source_type": "official_blog",
+        "source_url": "https://www.anthropic.com/news",
+        "title": "Watched page update candidate: Anthropic official_blog",
+        "summary": "Newsroom \\ Anthropic Skip to main content News Research Policy Commitments Company Try Claude News Latest news December 14, 2026 Announcements Nov 9, 2026 Introducing Claude Fable 5.2 and Claude Mythos 5.2 Our most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences. Scaling laws Dec 4, 2026 Measuring model capabilities for pacing the frontier Jared Kaplan shares Anthropic’s pretraining loss curve, and weighs the advantages and drawbacks of using loss to pace frontier AI. Announcements Dec 5, 2026 Joint statement from Anthropic and OpenAI on recent advances in cryptography We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards. Announcements Oct 7, 2026 Introducing Claude Haiku 5.5 Claude Haiku 5.5 is our fastest, most capable small model. Built for high-volume work like summarization, subagents, and browser use. Announcements Sep 22, 2026 Introducing Claude Opus 5.5 Claude Opus 5.5 leads in agentic coding and knowledge work, and costs 40% less to run than Opus 5 on typical workloads. Science Oct 27, 2026 Early progress on accelerating drug development with Claude We're at the start of a major effort to speed up drug development with Claude. Over the past several months, our scientists have engaged",
+        "url": "https://www.anthropic.com/news",
+        "published_at": "2026-12-14T18:54:30Z",
+        "detected_at": "2026-12-14T18:54:30Z",
+        "matched_watch_terms": [
+          "agent"
+        ],
+        "candidate_features": [],
+        "candidate_asi": [],
+        "candidate_lifecycle_stages": [],
+        "priority": "high",
+        "status": "needs_review"
+      }
+    },
+    {
+      "source_id": "S205",
+      "title": "Update: Watched page update candidate: Anthropic docs_page",
+      "type": "update_candidate",
+      "object_id": "e7319e154baf5c78224b22a0",
+      "local_path": "data/updates/pending_updates.json#e7319e154baf5c78224b22a0",
+      "url": "https://docs.anthropic.com/",
+      "tags": [
+        "ASI02",
+        "ASI05",
+        "update_intelligence"
+      ],
+      "text": "Update intelligence record. Title: Watched page update candidate: Anthropic docs_page. Vendor: Anthropic. Priority: critical. ASI: ASI02; ASI05. Features: code_execution_security; tool_security. Summary: Start building with Claude - Claude Platform Docs Claude Platform Docs Messages Managed Agents Admin Resources  Best practices Models & pricing SDKs, CLI, and libraries Claude API skill Release notes  API reference  English   Console Log in  Start building with Claude Claude Platform gives you programmatic access to the same Claude models used in claude.ai and Claude Code.  Search ⌘ K Ctrl K  Quickstart  Get API key /claude-api build an agent that triages our support queue nightly. Start a new project for it. /claude-api build an agent that triages our support queue nightly. Start a new project for it.  Start fresh   Claude Code Desktop Desktop    Automate work Automate  Build chat tools Chat  Extract data Extract  Generate content Generate Explore Claude models If you’re unsure which model to use, start with Claude Opus 5.5 for most workloads. Use Claude Fable 5.2 for demanding reasoning and long-horizon agentic work, or when your evals on Claude Opus 5.5 at higher effort still fall short. All current models support text and image input, text output, multilingual capabilities, vision, and tool use. Fable 5.2 Most capable claude-fable-5-2 For demanding reasoning and long-horizon agentic work Input / MTok $8 Output / MTok $40 Opus 5.5 Complex projects claude-opus-5-5 For long-running agentic coding and knowledge work Input / MTok $4 Output / MTok $20 Sonnet 5.5 Everyday tasks claude-sonnet-5-5 The best combination of speed and intelligence Input / MTok $2 Out",
+      "metadata": {
+        "id": "e7319e154baf5c78224b22a0",
+        "vendor_id": "anthropic",
+        "vendor_name": "Anthropic",
+        "source_type": "docs_page",
+        "source_url": "https://docs.anthropic.com/",
+        "title": "Watched page update candidate: Anthropic docs_page",
+        "summary": "Start building with Claude - Claude Platform Docs Claude Platform Docs Messages Managed Agents Admin Resources  Best practices Models & pricing SDKs, CLI, and libraries Claude API skill Release notes  API reference  English   Console Log in  Start building with Claude Claude Platform gives you programmatic access to the same Claude models used in claude.ai and Claude Code.  Search ⌘ K Ctrl K  Quickstart  Get API key /claude-api build an agent that triages our support queue nightly. Start a new project for it. /claude-api build an agent that triages our support queue nightly. Start a new project for it.  Start fresh   Claude Code Desktop Desktop    Automate work Automate  Build chat tools Chat  Extract data Extract  Generate content Generate Explore Claude models If you’re unsure which model to use, start with Claude Opus 5.5 for most workloads. Use Claude Fable 5.2 for demanding reasoning and long-horizon agentic work, or when your evals on Claude Opus 5.5 at higher effort still fall short. All current models support text and image input, text output, multilingual capabilities, vision, and tool use. Fable 5.2 Most capable claude-fable-5-2 For demanding reasoning and long-horizon agentic work Input / MTok $8 Output / MTok $40 Opus 5.5 Complex projects claude-opus-5-5 For long-running agentic coding and knowledge work Input / MTok $4 Output / MTok $20 Sonnet 5.5 Everyday tasks claude-sonnet-5-5 The best combination of speed and intelligence Input / MTok $2 Out",
+        "url": "https://docs.anthropic.com/",
+        "published_at": "2026-12-14T18:54:30Z",
+        "detected_at": "2026-12-14T18:54:30Z",
+        "matched_watch_terms": [
+          "tool use"
+        ],
+        "candidate_features": [
+          "code_execution_security",
+          "tool_security"
+        ],
+        "candidate_asi": [
+          "ASI02",
+          "ASI05"
+        ],
+        "candidate_lifecycle_stages": [
+          "deploy",
+          "develop_experiment",
+          "operate",
+          "test_evaluate"
+        ],
+        "priority": "critical",
+        "status": "needs_review"
+      }
+    },
+    {
+      "source_id": "S206",
+      "title": "Update: Watched page update candidate: Microsoft Azure AI release_notes",
+      "type": "update_candidate",
+      "object_id": "69356c1a654f3e05623aed52",
+      "local_path": "data/updates/pending_updates.json#69356c1a654f3e05623aed52",
+      "url": "https://learn.microsoft.com/en-us/azure/ai-services/content-safety/",
+      "tags": [
+        "ASI02",
+        "update_intelligence"
+      ],
+      "text": "Update intelligence record. Title: Watched page update candidate: Microsoft Azure AI release_notes. Vendor: Microsoft Azure AI. Priority: medium. ASI: ASI02. Features: tool_security. Summary: Azure AI Content Safety documentation - Quickstarts, Tutorials, API Reference - Foundry Tools | Microsoft Learn Skip to main content This browser is no longer supported. Upgrade to Microsoft Edge to take advantage of the latest features, security updates, and technical support. Download Microsoft Edge More info about Internet Explorer and Microsoft Edge Table of contents Read in English Edit Azure AI Content Safety documentation The cloud-based Azure AI Content Safety API provides developers with access to advanced algorithms for processing images and text and flagging content that is potentially offensive, risky, or otherwise undesirable. About Azure AI Content Safety Overview What is Azure AI Content Safety? Get started Content Safety Studio Concept Harm categories What's new What's new in Azure AI Content Safety Image moderation Concept Harm categories Custom categories (preview) Quickstart Using Content Safety Studio Using the REST API or client SDKs multimodal (/azure/machine-learning/concept-retrieval-augmented-generation How-To Guide Use custom categories (standard) (preview) Use custom categories (rapid) (preview) Text moderation Concept Harm categories Custom categories (preview) Groundedness detection Quickstart Using Content Safety Studio Using the REST API or client SDKs Detect groundedness in LLM responses How-To Guide Use custom categories (standard) (preview) Use custom categories (rapid) (preview) Use a blocklist User input risk detection Concept Prompt Shield",
+      "metadata": {
+        "id": "69356c1a654f3e05623aed52",
+        "vendor_id": "microsoft",
+        "vendor_name": "Microsoft Azure AI",
+        "source_type": "release_notes",
+        "source_url": "https://learn.microsoft.com/en-us/azure/ai-services/content-safety/",
+        "title": "Watched page update candidate: Microsoft Azure AI release_notes",
+        "summary": "Azure AI Content Safety documentation - Quickstarts, Tutorials, API Reference - Foundry Tools | Microsoft Learn Skip to main content This browser is no longer supported. Upgrade to Microsoft Edge to take advantage of the latest features, security updates, and technical support. Download Microsoft Edge More info about Internet Explorer and Microsoft Edge Table of contents Read in English Edit Azure AI Content Safety documentation The cloud-based Azure AI Content Safety API provides developers with access to advanced algorithms for processing images and text and flagging content that is potentially offensive, risky, or otherwise undesirable. About Azure AI Content Safety Overview What is Azure AI Content Safety? Get started Content Safety Studio Concept Harm categories What's new What's new in Azure AI Content Safety Image moderation Concept Harm categories Custom categories (preview) Quickstart Using Content Safety Studio Using the REST API or client SDKs multimodal (/azure/machine-learning/concept-retrieval-augmented-generation How-To Guide Use custom categories (standard) (preview) Use custom categories (rapid) (preview) Text moderation Concept Harm categories Custom categories (preview) Groundedness detection Quickstart Using Content Safety Studio Using the REST API or client SDKs Detect groundedness in LLM responses How-To Guide Use custom categories (standard) (preview) Use custom categories (rapid) (preview) Use a blocklist User input risk detection Concept Prompt Shield",
+        "url": "https://learn.microsoft.com/en-us/azure/ai-services/content-safety/",
+        "published_at": "2026-12-14T18:54:31Z",
+        "detected_at": "2026-12-14T18:54:31Z",
+        "matched_watch_terms": [
+          "Prompt Shield",
+          "Content Safety",
+          "groundedness"
+        ],
+        "candidate_features": [
+          "tool_security"
+        ],
+        "candidate_asi": [
+          "ASI02"
+        ],
+        "candidate_lifecycle_stages": [
+          "deploy",
+          "develop_experiment",
+          "test_evaluate"
+        ],
+        "priority": "medium",
+        "status": "needs_review"
+      }
+    },
+    {
+      "source_id": "S207",
+      "title": "Update: Watched page update candidate: AWS Bedrock release_notes",
+      "type": "update_candidate",
+      "object_id": "247228a09d6bbe4b70d6ba99",
+      "local_path": "data/updates/pending_updates.json#247228a09d6bbe4b70d6ba99",
+      "url": "https://aws.amazon.com/bedrock/guardrails/",
+      "tags": [
+        "ASI02",
+        "ASI03",
+        "ASI05",
+        "ASI06",
+        "update_intelligence"
+      ],
+      "text": "Update intelligence record. Title: Watched page update candidate: AWS Bedrock release_notes. Vendor: AWS Bedrock. Priority: critical. ASI: ASI02; ASI03; ASI05; ASI06. Features: RAG_memory_security; agent_identity; code_execution_security; tool_security. Summary: Generative AI Data Governance – Amazon Bedrock Guardrails – AWS Skip to main content Filter: All English Contact us AWS Marketplace Support My account re:Invent Discover AWS Products Solutions Pricing Resources Search Filter: All Sign in to console Create account Explore topics 2026 re:Invent launches Every new service and feature from re:Invent 2026 Build with Amazon Ergo Fast, low cost frontier open weight model for agentic work Best of AWS re:Invent Register free for 60+ top sessions and live Q&A on December 15 Automated reasoning AWS Greenlight keeps agents within bounds and on task Shared knowledge for agents Let agents understand how your business works with AWS Context Missed re:Invent? Stream keynotes and sessions on demand from re:Invent 2026 News & announcements AWS blog About AWS AWS is the world's most comprehensive cloud, enabling organizations to accelerate innovation, reduce costs, and scale more efficiently Why AWS Getting Started Security Compliance Trust Center Sustainability Our Impact Global Infrastructure Careers Featured Products Analytics Application Integration Artificial Intelligence Business Applications Compute Customer Experience Databases Developer Tools End User Computing Game Tech Management Tools Media Services Migration & Modernization Multicloud & Hybrid Networking & Content Delivery Operations Security & Identity Storage Supply Chain Browse all products Transformation Hubs Migrate to modernize → Modernize to unlock data → unlock data to run",
+      "metadata": {
+        "id": "247228a09d6bbe4b70d6ba99",
+        "vendor_id": "aws",
+        "vendor_name": "AWS Bedrock",
+        "source_type": "release_notes",
+        "source_url": "https://aws.amazon.com/bedrock/guardrails/",
+        "title": "Watched page update candidate: AWS Bedrock release_notes",
+        "summary": "Generative AI Data Governance – Amazon Bedrock Guardrails – AWS Skip to main content Filter: All English Contact us AWS Marketplace Support My account re:Invent Discover AWS Products Solutions Pricing Resources Search Filter: All Sign in to console Create account Explore topics 2026 re:Invent launches Every new service and feature from re:Invent 2026 Build with Amazon Ergo Fast, low cost frontier open weight model for agentic work Best of AWS re:Invent Register free for 60+ top sessions and live Q&A on December 15 Automated reasoning AWS Greenlight keeps agents within bounds and on task Shared knowledge for agents Let agents understand how your business works with AWS Context Missed re:Invent? Stream keynotes and sessions on demand from re:Invent 2026 News & announcements AWS blog About AWS AWS is the world's most comprehensive cloud, enabling organizations to accelerate innovation, reduce costs, and scale more efficiently Why AWS Getting Started Security Compliance Trust Center Sustainability Our Impact Global Infrastructure Careers Featured Products Analytics Application Integration Artificial Intelligence Business Applications Compute Customer Experience Databases Developer Tools End User Computing Game Tech Management Tools Media Services Migration & Modernization Multicloud & Hybrid Networking & Content Delivery Operations Security & Identity Storage Supply Chain Browse all products Transformation Hubs Migrate to modernize → Modernize to unlock data → unlock data to run ",
+        "url": "https://aws.amazon.com/bedrock/guardrails/",
+        "published_at": "2026-12-14T18:54:43Z",
+        "detected_at": "2026-12-14T18:54:43Z",
+        "matched_watch_terms": [
+          "Guardrails",
+          "Bedrock",
+          "automated reasoning"
+        ],
+        "candidate_features": [
+          "RAG_memory_security",
+          "agent_identity",
+          "code_execution_security",
+          "tool_security"
+        ],
+        "candidate_asi": [
+          "ASI02",
+          "ASI03",
+          "ASI05",
+          "ASI06"
+        ],
+        "candidate_lifecycle_stages": [
+          "augment_finetune_data",
+          "deploy",
+          "develop_experiment",
+          "govern",
+          "monitor",
+          "operate",
+          "scope_plan",
+          "test_evaluate"
+        ],
+        "priority": "critical",
+        "status": "needs_review"
+      }
+    },
+    {
+      "source_id": "S208",
+      "title": "Update: Watched page update candidate: AWS Bedrock official_blog",
+      "type": "update_candidate",
+      "object_id": "d03f151a7d22c491bf6f8a37",
+      "local_path": "data/updates/pending_updates.json#d03f151a7d22c491bf6f8a37",
+      "url": "https://aws.amazon.com/blogs/machine-learning/",
+      "tags": [
+        "ASI02",
+        "ASI03",
+        "ASI05",
+        "ASI06",
+        "update_intelligence"
+      ],
+      "text": "Update intelligence record. Title: Watched page update candidate: AWS Bedrock official_blog. Vendor: AWS Bedrock. Priority: critical. ASI: ASI02; ASI03; ASI05; ASI06. Features: RAG_memory_security; agent_identity; code_execution_security; tool_security. Summary: Artificial Intelligence Skip to Main Content Filter: All English Contact us AWS Marketplace Support My account re:Invent Discover AWS Products Solutions Pricing Resources Search Filter: All Sign in to console Create account Explore topics AWS re:Invent Livestream Go beyond watching with guided labs and live Q&A Build & Deploy AI Agents 88% of agent pilots stall. Learn what the rest do differently Get started Sign up free, connect your coding agent, and start building Data for agentic AI The 7 essential data capabilities to scale agentic AI Analyst Report AWS named a Leader in the 2026 Gartner Magic Quadrant for SCPS AI for Small Businesses Solutions designed for your business. Delivered by AWS Partners News & announcements AWS blog About AWS AWS is the world's most comprehensive cloud, enabling organizations to accelerate innovation, reduce costs, and scale more efficiently Why AWS Getting Started Security Compliance Trust Center Sustainability Our Impact Global Infrastructure Careers Featured Products Analytics Application Integration Artificial Intelligence Business Applications Compute Customer Experience Databases Developer Tools End User Computing Game Tech Management Tools Media Services Migration & Modernization Multicloud & Hybrid Networking & Content Delivery Operations Security & Identity Storage Supply Chain Browse all products Transformation Hubs Migrate to modernize → Modernize to unlock data → unlock data to run AI Migrate & Modernize Clear technical debt, moder",
+      "metadata": {
+        "id": "d03f151a7d22c491bf6f8a37",
+        "vendor_id": "aws",
+        "vendor_name": "AWS Bedrock",
+        "source_type": "official_blog",
+        "source_url": "https://aws.amazon.com/blogs/machine-learning/",
+        "title": "Watched page update candidate: AWS Bedrock official_blog",
+        "summary": "Artificial Intelligence Skip to Main Content Filter: All English Contact us AWS Marketplace Support My account re:Invent Discover AWS Products Solutions Pricing Resources Search Filter: All Sign in to console Create account Explore topics AWS re:Invent Livestream Go beyond watching with guided labs and live Q&A Build & Deploy AI Agents 88% of agent pilots stall. Learn what the rest do differently Get started Sign up free, connect your coding agent, and start building Data for agentic AI The 7 essential data capabilities to scale agentic AI Analyst Report AWS named a Leader in the 2026 Gartner Magic Quadrant for SCPS AI for Small Businesses Solutions designed for your business. Delivered by AWS Partners News & announcements AWS blog About AWS AWS is the world's most comprehensive cloud, enabling organizations to accelerate innovation, reduce costs, and scale more efficiently Why AWS Getting Started Security Compliance Trust Center Sustainability Our Impact Global Infrastructure Careers Featured Products Analytics Application Integration Artificial Intelligence Business Applications Compute Customer Experience Databases Developer Tools End User Computing Game Tech Management Tools Media Services Migration & Modernization Multicloud & Hybrid Networking & Content Delivery Operations Security & Identity Storage Supply Chain Browse all products Transformation Hubs Migrate to modernize → Modernize to unlock data → unlock data to run AI Migrate & Modernize Clear technical debt, moder",
+        "url": "https://aws.amazon.com/blogs/machine-learning/",
+        "published_at": "2026-12-14T18:54:43Z",
+        "detected_at": "2026-12-14T18:54:43Z",
+        "matched_watch_terms": [
+          "agents",
+          "security"
+        ],
+        "candidate_features": [
+          "RAG_memory_security",
+          "agent_identity",
+          "code_execution_security",
+          "tool_security"
+        ],
+        "candidate_asi": [
+          "ASI02",
+          "ASI03",
+          "ASI05",
+          "ASI06"
+        ],
+        "candidate_lifecycle_stages": [
+          "augment_finetune_data",
+          "deploy",
+          "develop_experiment",
+          "govern",
+          "monitor",
+          "operate",
+          "scope_plan",
+          "test_evaluate"
+        ],
+        "priority": "critical",
+        "status": "needs_review"
+      }
+    },
+    {
+      "source_id": "S209",
+      "title": "Update: Watched page update candidate: Google Cloud / Vertex AI docs_page",
+      "type": "update_candidate",
+      "object_id": "a62ad3c1047966f12a22fa53",
+      "local_path": "data/updates/pending_updates.json#a62ad3c1047966f12a22fa53",
+      "url": "https://cloud.google.com/security/products/model-armor",
+      "tags": [
+        "ASI01",
+        "ASI02",
+        "ASI05",
+        "update_intelligence"
+      ],
+      "text": "Update intelligence record. Title: Watched page update candidate: Google Cloud / Vertex AI docs_page. Vendor: Google Cloud / Vertex AI. Priority: critical. ASI: ASI01; ASI02; ASI05. Features: code_execution_security; guardrails. Summary: Model Armor | Google Cloud Page Contents Model Armor Protect AI prompts, responses, and agent interactions Runtime security for generative and agentic AI, Model Armor provides comprehensive protections against prompt injection, sensitive data leaks, and harmful content. Try Model Armor free Read documentation Model Armor offers a free tier; try it today . Product highlights Screens AI prompts, responses, and agent interactions Detects and prevents sensitive data leaks Blocks prompt injection, jailbreaking, and malware Get an executive summary on Model Armor Features AI model and agent threat detection Proactively identifies and blocks prompt injection and jailbreaking techniques designed to manipulate or compromise LLMs and agents. It also detects malicious URLs embedded in prompts or responses before they can cause harm. Granular content safety Provides fine-grained control of harmful, unethical, or undesirable content, such as hate speech, harassment, sexually explicit material, and dangerous topics. Use adjustable confidence thresholds to allow organizations to precisely tune enforcement based on specific application context, user base, and risk tolerance. Integrated sensitive data protection Integrated with Google Cloud's Sensitive Data Protection service and specifically adapted for the unpredictability of AI-generated text. Model Armor helps prevent the leakage of personal identifiable information (PII), financial information, credentials, and custom-defined sensitive d",
+      "metadata": {
+        "id": "a62ad3c1047966f12a22fa53",
+        "vendor_id": "google",
+        "vendor_name": "Google Cloud / Vertex AI",
+        "source_type": "docs_page",
+        "source_url": "https://cloud.google.com/security/products/model-armor",
+        "title": "Watched page update candidate: Google Cloud / Vertex AI docs_page",
+        "summary": "Model Armor | Google Cloud Page Contents Model Armor Protect AI prompts, responses, and agent interactions Runtime security for generative and agentic AI, Model Armor provides comprehensive protections against prompt injection, sensitive data leaks, and harmful content. Try Model Armor free Read documentation Model Armor offers a free tier; try it today . Product highlights Screens AI prompts, responses, and agent interactions Detects and prevents sensitive data leaks Blocks prompt injection, jailbreaking, and malware Get an executive summary on Model Armor Features AI model and agent threat detection Proactively identifies and blocks prompt injection and jailbreaking techniques designed to manipulate or compromise LLMs and agents. It also detects malicious URLs embedded in prompts or responses before they can cause harm. Granular content safety Provides fine-grained control of harmful, unethical, or undesirable content, such as hate speech, harassment, sexually explicit material, and dangerous topics. Use adjustable confidence thresholds to allow organizations to precisely tune enforcement based on specific application context, user base, and risk tolerance. Integrated sensitive data protection Integrated with Google Cloud's Sensitive Data Protection service and specifically adapted for the unpredictability of AI-generated text. Model Armor helps prevent the leakage of personal identifiable information (PII), financial information, credentials, and custom-defined sensitive d",
+        "url": "https://cloud.google.com/security/products/model-armor",
+        "published_at": "2026-12-14T18:54:43Z",
+        "detected_at": "2026-12-14T18:54:43Z",
+        "matched_watch_terms": [
+          "Model Armor",
+          "prompt injection",
+          "jailbreak",
+          "safety"
+        ],
+        "candidate_features": [
+          "code_execution_security",
+          "guardrails"
+        ],
+        "candidate_asi": [
+          "ASI01",
+          "ASI02",
+          "ASI05"
+        ],
+        "candidate_lifecycle_stages": [
+          "deploy",
+          "operate",
+          "test_evaluate"
+        ],
+        "priority": "critical",
+        "status": "needs_review"
+      }
+    },
+    {
+      "source_id": "S210",
+      "title": "Update: Watched page update candidate: Google Cloud / Vertex AI release_notes",
+      "type": "update_candidate",
+      "object_id": "b98b6a47921d3827a745f029",
+      "local_path": "data/updates/pending_updates.json#b98b6a47921d3827a745f029",
+      "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/release-notes",
+      "tags": [
+        "ASI02",
+        "ASI05",
+        "ASI06",
+        "ASI08",
+        "ASI10",
+        "update_intelligence"
+      ],
+      "text": "Update intelligence record. Title: Watched page update candidate: Google Cloud / Vertex AI release_notes. Vendor: Google Cloud / Vertex AI. Priority: critical. ASI: ASI02; ASI05; ASI06; ASI08; ASI10. Features: RAG_memory_security; code_execution_security; observability; tool_security. Summary: Vertex AI release notes | Generative AI on Vertex AI | Google Cloud Documentation Skip to main content Documentation close Get Started Get Started with Google Cloud Product List Cloud Customer Care Featured Products Agent Platform Apigee API Management BigQuery Compute Engine Cloud CDN Cloud Run Cloud Storage Cloud SQL Gemini Enterprise Google Kubernetes Engine Looker Cross-product Tools Access and resources management Costs and usage management Infrastructure as code SDK, languages, frameworks, and tools Technology Areas AI and ML Application development Application hosting Compute Data analytics and pipelines Databases Distributed, hybrid, and multicloud Industry solutions Migration Networking Observability and monitoring Security Storage / Console English Deutsch Español – América Latina Français Português – Brasil 中文 – 简体 日本語 한국어 Sign in Vertex AI Generative AI on Vertex AI Start free Guides Code samples Prompt gallery Resources Pricing Documentation More Guides Code samples Prompt gallery Resources Pricing Console Resources Release notes Current Archive Service Level Agreement Get Started Get Started with Google Cloud Product List Cloud Customer Care Featured Products Agent Platform Apigee API Management BigQuery Compute Engine Cloud CDN Cloud Run Cloud Storage Cloud SQL Gemini Enterprise Google Kubernetes Engine Looker Cross-product Tools Access and resources management Costs and usage management Infrastructure as code SDK, languages, frameworks, and tools Technology Ar",
+      "metadata": {
+        "id": "b98b6a47921d3827a745f029",
+        "vendor_id": "google",
+        "vendor_name": "Google Cloud / Vertex AI",
+        "source_type": "release_notes",
+        "source_url": "https://cloud.google.com/vertex-ai/generative-ai/docs/release-notes",
+        "title": "Watched page update candidate: Google Cloud / Vertex AI release_notes",
+        "summary": "Vertex AI release notes | Generative AI on Vertex AI | Google Cloud Documentation Skip to main content Documentation close Get Started Get Started with Google Cloud Product List Cloud Customer Care Featured Products Agent Platform Apigee API Management BigQuery Compute Engine Cloud CDN Cloud Run Cloud Storage Cloud SQL Gemini Enterprise Google Kubernetes Engine Looker Cross-product Tools Access and resources management Costs and usage management Infrastructure as code SDK, languages, frameworks, and tools Technology Areas AI and ML Application development Application hosting Compute Data analytics and pipelines Databases Distributed, hybrid, and multicloud Industry solutions Migration Networking Observability and monitoring Security Storage / Console English Deutsch Español – América Latina Français Português – Brasil 中文 – 简体 日本語 한국어 Sign in Vertex AI Generative AI on Vertex AI Start free Guides Code samples Prompt gallery Resources Pricing Documentation More Guides Code samples Prompt gallery Resources Pricing Console Resources Release notes Current Archive Service Level Agreement Get Started Get Started with Google Cloud Product List Cloud Customer Care Featured Products Agent Platform Apigee API Management BigQuery Compute Engine Cloud CDN Cloud Run Cloud Storage Cloud SQL Gemini Enterprise Google Kubernetes Engine Looker Cross-product Tools Access and resources management Costs and usage management Infrastructure as code SDK, languages, frameworks, and tools Technology Ar",
+        "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/release-notes",
+        "published_at": "2026-12-14T18:54:44Z",
+        "detected_at": "2026-12-14T18:54:44Z",
+        "matched_watch_terms": [
+          "agent"
+        ],
+        "candidate_features": [
+          "RAG_memory_security",
+          "code_execution_security",
+          "observability",
+          "tool_security"
+        ],
+        "candidate_asi": [
+          "ASI02",
+          "ASI05",
+          "ASI06",
+          "ASI08",
+          "ASI10"
+        ],
+        "candidate_lifecycle_stages": [
+          "augment_finetune_data",
+          "deploy",
+          "develop_experiment",
+          "govern",
+          "monitor",
+          "operate",
+          "test_evaluate"
+        ],
+        "priority": "critical",
+        "status": "needs_review"
+      }
+    },
+    {
+      "source_id": "S211",
+      "title": "Update: Watched page update candidate: Palo Alto Networks Prisma AIRS official_blog",
+      "type": "update_candidate",
+      "object_id": "f951e937bd3fe32738d896e7",
+      "local_path": "data/updates/pending_updates.json#f951e937bd3fe32738d896e7",
+      "url": "https://www.paloaltonetworks.com/blog/",
+      "tags": [
+        "update_intelligence"
+      ],
+      "text": "Update intelligence record. Title: Watched page update candidate: Palo Alto Networks Prisma AIRS official_blog. Vendor: Palo Alto Networks Prisma AIRS. Priority: low. ASI: . Features: . Summary: Palo Alto Networks Blog | Stay protected in an AI world You are using an outdated browser. Please upgrade your browser to improve your experience. Protect Against Russia-Ukraine Cyber Activity --> The Mythos moment is coming for Cryptography. Get ready for what’s next. Editor’s Note — December 03: Our perspective on frontier AI reaching a Mythos moment for cryptographic security has now got major validation from the NSA, CISA, NCSC UK, Cyber Gov Australia and the Office of the National Cyber Director. Their new guidance urging organizations to accelerate their transition to post-quantum cryptography now is timely and completely aligned with our viewpoint. AI Security Cybersecurity Points of View Dec 01, 2026 By Anand Oswal Latest Blogs Cybersecurity , Products and Services , Public Sector , Vertical When Cyber Shifts at AI Speed: Why Prisma Browser Is a Smart First Step for... Dec 09, 2026 By Jason Crist AI Security , Cybersecurity UK NCAP: A New Era of Collective Defence Dec 09, 2026 By Carla Baker AI Security , Cybersecurity , Points of View , Public Sector Built-in Protection: How Australia’s Public Safety Legacy and Proposed New ... Dec 08, 2026 By Nicole Quinn AI Security , Threat Intelligence , Unit 42 The ARTEX Wake-Up Call: Why Response Speed Is Cybersecurity’s New Metric Dec 08, 2026 By Stefano Ciminelli Cybersecurity , Points of View Securing Critical National Infrastructure in the Age of Hybrid Warfare Dec 03, 2026 By Helmut Reisinger Partners , Points of View , Pr",
+      "metadata": {
+        "id": "f951e937bd3fe32738d896e7",
+        "vendor_id": "palo-alto",
+        "vendor_name": "Palo Alto Networks Prisma AIRS",
+        "source_type": "official_blog",
+        "source_url": "https://www.paloaltonetworks.com/blog/",
+        "title": "Watched page update candidate: Palo Alto Networks Prisma AIRS official_blog",
+        "summary": "Palo Alto Networks Blog | Stay protected in an AI world You are using an outdated browser. Please upgrade your browser to improve your experience. Protect Against Russia-Ukraine Cyber Activity --> The Mythos moment is coming for Cryptography. Get ready for what’s next. Editor’s Note — December 03: Our perspective on frontier AI reaching a Mythos moment for cryptographic security has now got major validation from the NSA, CISA, NCSC UK, Cyber Gov Australia and the Office of the National Cyber Director. Their new guidance urging organizations to accelerate their transition to post-quantum cryptography now is timely and completely aligned with our viewpoint. AI Security Cybersecurity Points of View Dec 01, 2026 By Anand Oswal Latest Blogs Cybersecurity , Products and Services , Public Sector , Vertical When Cyber Shifts at AI Speed: Why Prisma Browser Is a Smart First Step for... Dec 09, 2026 By Jason Crist AI Security , Cybersecurity UK NCAP: A New Era of Collective Defence Dec 09, 2026 By Carla Baker AI Security , Cybersecurity , Points of View , Public Sector Built-in Protection: How Australia’s Public Safety Legacy and Proposed New ... Dec 08, 2026 By Nicole Quinn AI Security , Threat Intelligence , Unit 42 The ARTEX Wake-Up Call: Why Response Speed Is Cybersecurity’s New Metric Dec 08, 2026 By Stefano Ciminelli Cybersecurity , Points of View Securing Critical National Infrastructure in the Age of Hybrid Warfare Dec 03, 2026 By Helmut Reisinger Partners , Points of View , Pr",
+        "url": "https://www.paloaltonetworks.com/blog/",
+        "published_at": "2026-12-14T18:54:45Z",
+        "detected_at": "2026-12-14T18:54:45Z",
+        "matched_watch_terms": [
+          "Prisma AIRS",
+          "AI security"
+        ],
+        "candidate_features": [],
+        "candidate_asi": [],
+        "candidate_lifecycle_stages": [],
+        "priority": "low",
+        "status": "needs_review"
+      }
+    },
+    {
+      "source_id": "S212",
+      "title": "Update: Watched page update candidate: Wiz AI Security official_blog",
+      "type": "update_candidate",
+      "object_id": "633d6487c5b26dcf3f6be032",
+      "local_path": "data/updates/pending_updates.json#633d6487c5b26dcf3f6be032",
+      "url": "https://www.wiz.io/blog",
+      "tags": [
+        "ASI05",
+        "update_intelligence"
+      ],
+      "text": "Update intelligence record. Title: Watched page update candidate: Wiz AI Security official_blog. Vendor: Wiz AI Security. Priority: critical. ASI: ASI05. Features: code_execution_security. Summary: Wiz Blog | Latest stories about Cloud Security Wiz Platform Solutions Pricing Resources Customers Company Sign in Get a demo All Research AI Product & Company News Security Product Public Sector Data Security CIRT Wiz Agents Blog Featured ZeroDay.Cloud 2026 Results: $810,000 Awarded Across 12 Confirmed Zero-Days Nir Ohfeld , Hillai Ben-Sasson , Tomer Schwartz December 14, 2026 At the competition hosted by Wiz Research at Black Hat Europe, researchers from around the globe exploited open-source software that underpins cloud and AI infrastructure Preventing Active NemesIIS (CVE-2026-142748) Exploitation with the Wiz Runtime Sensor + 2 Shahar Yakov , Arik Nemtsov , Shashank Golla and 2 more December 11, 2026 Stop active NemesIIS exploitation attempts in real time and keep your IIS workloads online while your team patches and reboots. Introducing Wiz Supply Chain Gateway Mike McGuire , Daniel Velikanski , Isaac Koren December 11, 2026 AI coding agents install open-source packages at machine speed, creating new supply chain risks. Learn how Wiz Supply Chain Gateway blocks malicious npm and PyPI packages at install time using your policies and Wiz threat intelligence. Meet Wiz Dev Companion, security that works inside your coding agent Mike McGuire , Karin Sukonik , Isaac Koren December 10, 2026 Wiz Dev Companion is now in public preview for Claude Code, Cursor, Copilot, and Codex. It checks the code your agent writes while the agent is writing it, so the agent can fix issues in th",
+      "metadata": {
+        "id": "633d6487c5b26dcf3f6be032",
+        "vendor_id": "wiz",
+        "vendor_name": "Wiz AI Security",
+        "source_type": "official_blog",
+        "source_url": "https://www.wiz.io/blog",
+        "title": "Watched page update candidate: Wiz AI Security official_blog",
+        "summary": "Wiz Blog | Latest stories about Cloud Security Wiz Platform Solutions Pricing Resources Customers Company Sign in Get a demo All Research AI Product & Company News Security Product Public Sector Data Security CIRT Wiz Agents Blog Featured ZeroDay.Cloud 2026 Results: $810,000 Awarded Across 12 Confirmed Zero-Days Nir Ohfeld , Hillai Ben-Sasson , Tomer Schwartz December 14, 2026 At the competition hosted by Wiz Research at Black Hat Europe, researchers from around the globe exploited open-source software that underpins cloud and AI infrastructure Preventing Active NemesIIS (CVE-2026-142748) Exploitation with the Wiz Runtime Sensor + 2 Shahar Yakov , Arik Nemtsov , Shashank Golla and 2 more December 11, 2026 Stop active NemesIIS exploitation attempts in real time and keep your IIS workloads online while your team patches and reboots. Introducing Wiz Supply Chain Gateway Mike McGuire , Daniel Velikanski , Isaac Koren December 11, 2026 AI coding agents install open-source packages at machine speed, creating new supply chain risks. Learn how Wiz Supply Chain Gateway blocks malicious npm and PyPI packages at install time using your policies and Wiz threat intelligence. Meet Wiz Dev Companion, security that works inside your coding agent Mike McGuire , Karin Sukonik , Isaac Koren December 10, 2026 Wiz Dev Companion is now in public preview for Claude Code, Cursor, Copilot, and Codex. It checks the code your agent writes while the agent is writing it, so the agent can fix issues in th",
+        "url": "https://www.wiz.io/blog",
+        "published_at": "2026-12-14T18:54:45Z",
+        "detected_at": "2026-12-14T18:54:45Z",
+        "matched_watch_terms": [
+          "AI security"
+        ],
+        "candidate_features": [
+          "code_execution_security"
+        ],
+        "candidate_asi": [
+          "ASI05"
+        ],
+        "candidate_lifecycle_stages": [
+          "deploy",
+          "operate",
+          "test_evaluate"
+        ],
+        "priority": "critical",
+        "status": "needs_review"
+      }
+    },
+    {
+      "source_id": "S213",
+      "title": "Update: Watched page update candidate: CrowdStrike AI Security official_blog",
+      "type": "update_candidate",
+      "object_id": "6a39da2223d845f1e4395049",
+      "local_path": "data/updates/pending_updates.json#6a39da2223d845f1e4395049",
+      "url": "https://www.crowdstrike.com/en-us/blog/",
+      "tags": [
+        "ASI05",
+        "update_intelligence"
+      ],
+      "text": "Update intelligence record. Title: Watched page update candidate: CrowdStrike AI Security official_blog. Vendor: CrowdStrike AI Security. Priority: critical. ASI: ASI05. Features: code_execution_security. Summary: Cybersecurity Blog | CrowdStrike Blog Featured CrowdStrike’s OpenClaw Research Exposes the Limits of LLM Self-Enforced Security Dec 10, 2026 New Details Emerge on VAPOR PANDA’s Ongoing Global ARTEX Campaign Dec 10, 2026 CrowdStrike Named a Market Shaper in the Gartner® Emerging Market Quadrant for AI TRiSM Services as of November 2026 Dec 09, 2026 The Rise of ARTEX: How Security Leaders Must Respond Dec 09, 2026 Recent CrowdStrike’s OpenClaw Research Exposes the Limits of LLM Self-Enforced Security Dec 10, 2026 New Details Emerge on VAPOR PANDA’s Ongoing Global ARTEX Campaign Dec 10, 2026 CrowdStrike Named a Market Shaper in the Gartner® Emerging Market Quadrant for AI TRiSM Services as of November 2026 Dec 09, 2026 The Rise of ARTEX: How Security Leaders Must Respond Dec 09, 2026 Video Video Highlights the 4 Key Steps to Successful Incident Response Dec 02, 2019 Helping Non-Security Stakeholders Understand ATT&CK in 10 Minutes or Less [VIDEO] Feb 21, 2019 Analyzing Targeted Intrusions Through the ATT&CK Framework Lens [VIDEO] Jan 22, 2019 Qatar’s Commercial Bank Chooses CrowdStrike Falcon®: A Partnership Based on Trust [VIDEO] Aug 20, 2018 Category Agentic SOC Agentic SOC The Rise of ARTEX: How Security Leaders Must Respond 12/09/26 CrowdStrike Extends the Agentic SOC to Detect and Stop Agent Insider Threats 11/04/26 What Makes a Good Security Agent? 5 Lessons from the AgentWorks Hackathon 11/02/26 CrowdStrike Delivers the Next Evolution of the Agentic SOC 09/02/26 Cloud & A",
+      "metadata": {
+        "id": "6a39da2223d845f1e4395049",
+        "vendor_id": "crowdstrike",
+        "vendor_name": "CrowdStrike AI Security",
+        "source_type": "official_blog",
+        "source_url": "https://www.crowdstrike.com/en-us/blog/",
+        "title": "Watched page update candidate: CrowdStrike AI Security official_blog",
+        "summary": "Cybersecurity Blog | CrowdStrike Blog Featured CrowdStrike’s OpenClaw Research Exposes the Limits of LLM Self-Enforced Security Dec 10, 2026 New Details Emerge on VAPOR PANDA’s Ongoing Global ARTEX Campaign Dec 10, 2026 CrowdStrike Named a Market Shaper in the Gartner® Emerging Market Quadrant for AI TRiSM Services as of November 2026 Dec 09, 2026 The Rise of ARTEX: How Security Leaders Must Respond Dec 09, 2026 Recent CrowdStrike’s OpenClaw Research Exposes the Limits of LLM Self-Enforced Security Dec 10, 2026 New Details Emerge on VAPOR PANDA’s Ongoing Global ARTEX Campaign Dec 10, 2026 CrowdStrike Named a Market Shaper in the Gartner® Emerging Market Quadrant for AI TRiSM Services as of November 2026 Dec 09, 2026 The Rise of ARTEX: How Security Leaders Must Respond Dec 09, 2026 Video Video Highlights the 4 Key Steps to Successful Incident Response Dec 02, 2019 Helping Non-Security Stakeholders Understand ATT&CK in 10 Minutes or Less [VIDEO] Feb 21, 2019 Analyzing Targeted Intrusions Through the ATT&CK Framework Lens [VIDEO] Jan 22, 2019 Qatar’s Commercial Bank Chooses CrowdStrike Falcon®: A Partnership Based on Trust [VIDEO] Aug 20, 2018 Category Agentic SOC Agentic SOC The Rise of ARTEX: How Security Leaders Must Respond 12/09/26 CrowdStrike Extends the Agentic SOC to Detect and Stop Agent Insider Threats 11/04/26 What Makes a Good Security Agent? 5 Lessons from the AgentWorks Hackathon 11/02/26 CrowdStrike Delivers the Next Evolution of the Agentic SOC 09/02/26 Cloud & A",
+        "url": "https://www.crowdstrike.com/en-us/blog/",
+        "published_at": "2026-12-14T18:54:46Z",
+        "detected_at": "2026-12-14T18:54:46Z",
+        "matched_watch_terms": [
+          "AI security",
+          "Falcon",
+          "agent"
+        ],
+        "candidate_features": [
+          "code_execution_security"
+        ],
+        "candidate_asi": [
+          "ASI05"
+        ],
+        "candidate_lifecycle_stages": [
+          "deploy",
+          "operate",
+          "test_evaluate"
+        ],
+        "priority": "critical",
+        "status": "needs_review"
+      }
+    },
+    {
+      "source_id": "S214",
+      "title": "Update: Watched page update candidate: Model Context Protocol docs_page",
+      "type": "update_candidate",
+      "object_id": "79f70c72fa4dd006b5118b4c",
+      "local_path": "data/updates/pending_updates.json#79f70c72fa4dd006b5118b4c",
+      "url": "https://modelcontextprotocol.io/docs/tutorials/security/security_best_practices",
+      "tags": [
+        "ASI02",
+        "ASI03",
+        "ASI04",
+        "ASI05",
+        "ASI07",
+        "update_intelligence"
+      ],
+      "text": "Update intelligence record. Title: Watched page update candidate: Model Context Protocol docs_page. Vendor: Model Context Protocol. Priority: critical. ASI: ASI02; ASI03; ASI04; ASI05; ASI07. Features: MCP_security; agent_identity; code_execution_security; tool_security. Summary: Security Best Practices - Model Context Protocol Documentation Index Fetch the complete documentation index at: /llms.txt Use this file to discover all available pages before exploring further. Skip to main content Assistant Responses are generated using AI and may contain mistakes. Want to contribute to MCP? Join the MCP Contributor Discord . Model Context Protocol home page Version 2026-07-28 (latest) Search... ⌘ K Ask Assistant ⌘ I Blog GitHub Discord Search... Navigation Security Security Best Practices Documentation Specification Extensions Registry SEPs Community Get started What is MCP? About MCP Architecture Servers Clients Versioning Develop with MCP Connect to local MCP servers Connect to remote MCP Servers Build with Agent Skills Build an MCP server Clients SDKs Security Understanding Authorization in MCP Security Best Practices Local Server Security Developer tools Inspector Debugging Examples Example Servers On this page Back to top Introduction Purpose and Scope Attacks and Mitigations Confused Deputy Problem Terminology Vulnerable Conditions Architecture and Attack Flows Attack Description Mitigation Token Passthrough Risks Mitigation Server-Side Request Forgery (SSRF) Attack Description Risks Mitigation SSRF Against Authorization Servers Resources and Tools State Handle Hijacking Attack Description Mitigation Local MCP Server Compromise Attack Description Risks Mitigation OAuth Authorization URL Validation Attack Description Risks Mitigation stdio Transport Se",
+      "metadata": {
+        "id": "79f70c72fa4dd006b5118b4c",
+        "vendor_id": "modelcontextprotocol",
+        "vendor_name": "Model Context Protocol",
+        "source_type": "docs_page",
+        "source_url": "https://modelcontextprotocol.io/docs/tutorials/security/security_best_practices",
+        "title": "Watched page update candidate: Model Context Protocol docs_page",
+        "summary": "Security Best Practices - Model Context Protocol Documentation Index Fetch the complete documentation index at: /llms.txt Use this file to discover all available pages before exploring further. Skip to main content Assistant Responses are generated using AI and may contain mistakes. Want to contribute to MCP? Join the MCP Contributor Discord . Model Context Protocol home page Version 2026-07-28 (latest) Search... ⌘ K Ask Assistant ⌘ I Blog GitHub Discord Search... Navigation Security Security Best Practices Documentation Specification Extensions Registry SEPs Community Get started What is MCP? About MCP Architecture Servers Clients Versioning Develop with MCP Connect to local MCP servers Connect to remote MCP Servers Build with Agent Skills Build an MCP server Clients SDKs Security Understanding Authorization in MCP Security Best Practices Local Server Security Developer tools Inspector Debugging Examples Example Servers On this page Back to top Introduction Purpose and Scope Attacks and Mitigations Confused Deputy Problem Terminology Vulnerable Conditions Architecture and Attack Flows Attack Description Mitigation Token Passthrough Risks Mitigation Server-Side Request Forgery (SSRF) Attack Description Risks Mitigation SSRF Against Authorization Servers Resources and Tools State Handle Hijacking Attack Description Mitigation Local MCP Server Compromise Attack Description Risks Mitigation OAuth Authorization URL Validation Attack Description Risks Mitigation stdio Transport Se",
+        "url": "https://modelcontextprotocol.io/docs/tutorials/security/security_best_practices",
+        "published_at": "2026-12-14T18:54:47Z",
+        "detected_at": "2026-12-14T18:54:47Z",
+        "matched_watch_terms": [
+          "security",
+          "OAuth",
+          "tool",
+          "server"
+        ],
+        "candidate_features": [
+          "MCP_security",
+          "agent_identity",
+          "code_execution_security",
+          "tool_security"
+        ],
+        "candidate_asi": [
+          "ASI02",
+          "ASI03",
+          "ASI04",
+          "ASI05",
+          "ASI07"
+        ],
+        "candidate_lifecycle_stages": [
+          "deploy",
+          "develop_experiment",
+          "govern",
+          "operate",
+          "test_evaluate"
+        ],
+        "priority": "critical",
+        "status": "needs_review"
+      }
+    },
+    {
+      "source_id": "S215",
+      "title": "Update: Watched page update candidate: OWASP GenAI Security Project docs_page",
+      "type": "triaged_update",
+      "object_id": "d22ed58f915a7821eadf9467",
+      "local_path": "data/updates/triaged_updates.json#d22ed58f915a7821eadf9467",
+      "url": "https://genai.owasp.org/ai-security-solutions-landscape/",
+      "tags": [
+        "ASI01",
+        "ASI02",
+        "ASI05",
+        "update_intelligence"
+      ],
+      "text": "Update intelligence record. Title: Watched page update candidate: OWASP GenAI Security Project docs_page. Vendor: OWASP GenAI Security Project. Priority: critical. ASI: ASI01; ASI02; ASI05. Features: code_execution_security; red_team; roadmap; tool_security. Summary: Solutions Directory - OWASP Gen AI Security Project Skip to content Join us in London, Black Hat Week on 12/9/2026 – Agentic AI Security Summit Europe 2026 | Register Now! GETTING STARTED Introduction MEETINGS CONTRIBUTING EVENTS GLOSSARY RESOURCES All LLM TOP 10 LLM Top 10 for 2026 LLM TOP 10 FOR 2025 LLM TOP 10 FOR 2023/24 AGENTIC TOP 10 AGENTIC TOP 10 2026 CHEAT SHEETS WHITEPAPERS TOOLS LEARNING VIDEOS SOLUTIONS DIRECTORY ROADMAP NEWSLETTER PROJECT INITIATIVES Top 10 for LLM and GenAI AGENTIC SECURITY AI Bill of Materials Ai Data Security AI Security Governance AI Security Solutions AI Threat Intel & Resp AI Red Teaming BLOG ABOUT Mission and Charter Governance LEADERSHIP INDUSTRY RECOGNITION CONTRIBUTORS SPONSORS SUPPORTERS SPONSORSHIP NEWSROOM CONTACT BRANDING GEN AI SECURITY Solution landscape AI Security Landscape – Solutions Directory The landscape directory includes traditional and emerging security controls addressing Generative AI, Agentic and AI Red Teaming. It is not a comprehensive list or an endorsement but a community resource of open source and proprietary solutions. Submit an Entry Search Simple Search content Clear Learn More about the AI Solutions Landscape Initiative Filters: Simple Sort Sort content By Solution (A-Z) By Solution (Z-A) LLMTop10 2025 Select content LLM Risks 2023 LLM01:25 (59) LLM02:25 (53) LLM06:25 (49) LLM07:25 (47) LLM03:25 (38) LLM04:25 (38) LLM05:25 (38) LLM09:25 (37) LLM10:25 (36) LLM08:25 (35) LLMTop10 2023 Select content LLM Risks",
+      "metadata": {
+        "id": "d22ed58f915a7821eadf9467",
         "vendor_id": "owasp-genai",
         "vendor_name": "OWASP GenAI Security Project",
         "source_type": "docs_page",
         "source_url": "https://genai.owasp.org/ai-security-solutions-landscape/",
-        "title": "Offline smoke-test update candidate",
-        "summary": "This synthetic candidate validates the update pipeline without network access. It should not be merged as evidence.",
+        "title": "Watched page update candidate: OWASP GenAI Security Project docs_page",
+        "summary": "Solutions Directory - OWASP Gen AI Security Project Skip to content Join us in London, Black Hat Week on 12/9/2026 – Agentic AI Security Summit Europe 2026 | Register Now! GETTING STARTED Introduction MEETINGS CONTRIBUTING EVENTS GLOSSARY RESOURCES All LLM TOP 10 LLM Top 10 for 2026 LLM TOP 10 FOR 2025 LLM TOP 10 FOR 2023/24 AGENTIC TOP 10 AGENTIC TOP 10 2026 CHEAT SHEETS WHITEPAPERS TOOLS LEARNING VIDEOS SOLUTIONS DIRECTORY ROADMAP NEWSLETTER PROJECT INITIATIVES Top 10 for LLM and GenAI AGENTIC SECURITY AI Bill of Materials Ai Data Security AI Security Governance AI Security Solutions AI Threat Intel & Resp AI Red Teaming BLOG ABOUT Mission and Charter Governance LEADERSHIP INDUSTRY RECOGNITION CONTRIBUTORS SPONSORS SUPPORTERS SPONSORSHIP NEWSROOM CONTACT BRANDING GEN AI SECURITY Solution landscape AI Security Landscape – Solutions Directory The landscape directory includes traditional and emerging security controls addressing Generative AI, Agentic and AI Red Teaming. It is not a comprehensive list or an endorsement but a community resource of open source and proprietary solutions. Submit an Entry Search Simple Search content Clear Learn More about the AI Solutions Landscape Initiative Filters: Simple Sort Sort content By Solution (A-Z) By Solution (Z-A) LLMTop10 2025 Select content LLM Risks 2023 LLM01:25 (59) LLM02:25 (53) LLM06:25 (49) LLM07:25 (47) LLM03:25 (38) LLM04:25 (38) LLM05:25 (38) LLM09:25 (37) LLM10:25 (36) LLM08:25 (35) LLMTop10 2023 Select content LLM Risks ",
         "url": "https://genai.owasp.org/ai-security-solutions-landscape/",
-        "published_at": "2026-05-21T08:27:48Z",
-        "detected_at": "2026-05-21T08:27:48Z",
-        "matched_watch_terms": [],
+        "published_at": "2026-12-14T18:54:29Z",
+        "detected_at": "2026-12-14T18:54:29Z",
+        "matched_watch_terms": [
+          "Solutions Landscape",
+          "Agentic"
+        ],
+        "candidate_features": [
+          "code_execution_security",
+          "red_team",
+          "roadmap",
+          "tool_security"
+        ],
+        "candidate_asi": [
+          "ASI01",
+          "ASI02",
+          "ASI05"
+        ],
+        "candidate_lifecycle_stages": [
+          "deploy",
+          "develop_experiment",
+          "govern",
+          "operate",
+          "test_evaluate"
+        ],
+        "priority": "critical",
+        "status": "needs_review",
+        "matched_tools": [
+          "art"
+        ],
+        "recommended_action": "roadmap_update",
+        "review_questions": [
+          "Is this an official vendor/standard source?",
+          "Does the update change tool capability, risk coverage, roadmap, or evidence confidence?",
+          "Is a benchmark case or incident mapping needed?"
+        ],
+        "triaged_at": "2026-12-14T18:54:47Z"
+      }
+    },
+    {
+      "source_id": "S216",
+      "title": "Update: Watched page update candidate: OWASP GenAI Security Project docs_page",
+      "type": "triaged_update",
+      "object_id": "56caf9ff3c84cf6183b9e125",
+      "local_path": "data/updates/triaged_updates.json#56caf9ff3c84cf6183b9e125",
+      "url": "https://genai.owasp.org/initiatives/agentic-security-initiative/",
+      "tags": [
+        "ASI01",
+        "ASI02",
+        "ASI05",
+        "update_intelligence"
+      ],
+      "text": "Update intelligence record. Title: Watched page update candidate: OWASP GenAI Security Project docs_page. Vendor: OWASP GenAI Security Project. Priority: critical. ASI: ASI01; ASI02; ASI05. Features: code_execution_security; red_team; roadmap; tool_security. Summary: Agentic Security Initiative - OWASP Gen AI Security Project Skip to content Join us in London, Black Hat Week on 12/9/2026 – Agentic AI Security Summit Europe 2026 | Register Now! GETTING STARTED Introduction MEETINGS CONTRIBUTING EVENTS GLOSSARY RESOURCES All LLM TOP 10 LLM Top 10 for 2026 LLM TOP 10 FOR 2025 LLM TOP 10 FOR 2023/24 AGENTIC TOP 10 AGENTIC TOP 10 2026 CHEAT SHEETS WHITEPAPERS TOOLS LEARNING VIDEOS SOLUTIONS DIRECTORY ROADMAP NEWSLETTER PROJECT INITIATIVES Top 10 for LLM and GenAI AGENTIC SECURITY AI Bill of Materials Ai Data Security AI Security Governance AI Security Solutions AI Threat Intel & Resp AI Red Teaming BLOG ABOUT Mission and Charter Governance LEADERSHIP INDUSTRY RECOGNITION CONTRIBUTORS SPONSORS SUPPORTERS SPONSORSHIP NEWSROOM CONTACT BRANDING GEN AI SECURITY Initiatives Agentic AI Security Initiative Securing autonomous agents and multi-step AI workflows The Agentic Security Research Initiative explores the emerging security implications of agentic systems, particularly those utilizing advanced frameworks (e.g., LangGraph, AutoGPT, CrewAI) and novel capabilities like Llama 3’s agentic features. Join the Initiative Resource Links: #team-genai-agentic-security-initiative Github Initiative Charter What’s New Resources Learning Videos Blog Securing Agentic Applications V2 Securing Agentic Applications V2: A Builder & Defender’s Guide from the OWASP GenAI Security Project provides practical, actionable guidance for designing, developing, deploying, a",
+      "metadata": {
+        "id": "56caf9ff3c84cf6183b9e125",
+        "vendor_id": "owasp-genai",
+        "vendor_name": "OWASP GenAI Security Project",
+        "source_type": "docs_page",
+        "source_url": "https://genai.owasp.org/initiatives/agentic-security-initiative/",
+        "title": "Watched page update candidate: OWASP GenAI Security Project docs_page",
+        "summary": "Agentic Security Initiative - OWASP Gen AI Security Project Skip to content Join us in London, Black Hat Week on 12/9/2026 – Agentic AI Security Summit Europe 2026 | Register Now! GETTING STARTED Introduction MEETINGS CONTRIBUTING EVENTS GLOSSARY RESOURCES All LLM TOP 10 LLM Top 10 for 2026 LLM TOP 10 FOR 2025 LLM TOP 10 FOR 2023/24 AGENTIC TOP 10 AGENTIC TOP 10 2026 CHEAT SHEETS WHITEPAPERS TOOLS LEARNING VIDEOS SOLUTIONS DIRECTORY ROADMAP NEWSLETTER PROJECT INITIATIVES Top 10 for LLM and GenAI AGENTIC SECURITY AI Bill of Materials Ai Data Security AI Security Governance AI Security Solutions AI Threat Intel & Resp AI Red Teaming BLOG ABOUT Mission and Charter Governance LEADERSHIP INDUSTRY RECOGNITION CONTRIBUTORS SPONSORS SUPPORTERS SPONSORSHIP NEWSROOM CONTACT BRANDING GEN AI SECURITY Initiatives Agentic AI Security Initiative Securing autonomous agents and multi-step AI workflows The Agentic Security Research Initiative explores the emerging security implications of agentic systems, particularly those utilizing advanced frameworks (e.g., LangGraph, AutoGPT, CrewAI) and novel capabilities like Llama 3’s agentic features. Join the Initiative Resource Links: #team-genai-agentic-security-initiative Github Initiative Charter What’s New Resources Learning Videos Blog Securing Agentic Applications V2 Securing Agentic Applications V2: A Builder & Defender’s Guide from the OWASP GenAI Security Project provides practical, actionable guidance for designing, developing, deploying, a",
+        "url": "https://genai.owasp.org/initiatives/agentic-security-initiative/",
+        "published_at": "2026-12-14T18:54:29Z",
+        "detected_at": "2026-12-14T18:54:29Z",
+        "matched_watch_terms": [
+          "Agentic Security Initiative",
+          "Top 10"
+        ],
+        "candidate_features": [
+          "code_execution_security",
+          "red_team",
+          "roadmap",
+          "tool_security"
+        ],
+        "candidate_asi": [
+          "ASI01",
+          "ASI02",
+          "ASI05"
+        ],
+        "candidate_lifecycle_stages": [
+          "deploy",
+          "develop_experiment",
+          "govern",
+          "operate",
+          "test_evaluate"
+        ],
+        "priority": "critical",
+        "status": "needs_review",
+        "matched_tools": [
+          "art"
+        ],
+        "recommended_action": "roadmap_update",
+        "review_questions": [
+          "Is this an official vendor/standard source?",
+          "Does the update change tool capability, risk coverage, roadmap, or evidence confidence?",
+          "Is a benchmark case or incident mapping needed?"
+        ],
+        "triaged_at": "2026-12-14T18:54:47Z"
+      }
+    },
+    {
+      "source_id": "S217",
+      "title": "Update: Watched page update candidate: OpenAI official_blog",
+      "type": "triaged_update",
+      "object_id": "31263f6aeef32ae072b813aa",
+      "local_path": "data/updates/triaged_updates.json#31263f6aeef32ae072b813aa",
+      "url": "https://openai.com/news/",
+      "tags": [
+        "update_intelligence"
+      ],
+      "text": "Update intelligence record. Title: Watched page update candidate: OpenAI official_blog. Vendor: OpenAI. Priority: low. ASI: . Features: . Summary: OpenAI News | OpenAI Skip to main content Research Products Business Developers Company Foundation (opens in a new window) Log in Try ChatGPT (opens in a new window) Research Products Business Developers Company Foundation (opens in a new window) Try ChatGPT (opens in a new window) Login OpenAI All Company Research Product Safety and Alignment Engineering Science Security Intelligence Age Global Affairs AI Adoption Applied AI All Filter Sort Switch cards to show Media Switch cards to hide Media Introducing GPT‑6.3 Astra Product Dec 11, 2026 GPT‑6.3 Astra System Card Publication Dec 11, 2026 (opens in a new window) Reconstructing molecular structures with AI Research Dec 10, 2026 Preventing violence-related harm in ChatGPT Safety and Alignment Dec 9, 2026 How Mazda and OpenAI are rethinking automotive design with Astra AI Adoption Dec 9, 2026 How much water and electricity does AI use? Global Affairs Dec 9, 2026 Scaling a coordinated response to critical vulnerabilities Security Dec 8, 2026 Millennium expands access to OpenAI models and expertise Company Dec 8, 2026 Joint statement from OpenAI and Anthropic on recent advances in cryptography Security Dec 5, 2026 Load more Research Research Index Research Overview Economic Research Latest Advancements GPT-6.3 Astra GPT-6.2 GPT-6.1 Sol GPT-6 Astra Safety Deployment Safety (opens in a new window) Security & Privacy Trust & Transparency Products ChatGPT (opens in a new window) ChatGPT Business (opens in a new window) ChatGPT Enter",
+      "metadata": {
+        "id": "31263f6aeef32ae072b813aa",
+        "vendor_id": "openai",
+        "vendor_name": "OpenAI",
+        "source_type": "official_blog",
+        "source_url": "https://openai.com/news/",
+        "title": "Watched page update candidate: OpenAI official_blog",
+        "summary": "OpenAI News | OpenAI Skip to main content Research Products Business Developers Company Foundation (opens in a new window) Log in Try ChatGPT (opens in a new window) Research Products Business Developers Company Foundation (opens in a new window) Try ChatGPT (opens in a new window) Login OpenAI All Company Research Product Safety and Alignment Engineering Science Security Intelligence Age Global Affairs AI Adoption Applied AI All Filter Sort Switch cards to show Media Switch cards to hide Media Introducing GPT‑6.3 Astra Product Dec 11, 2026 GPT‑6.3 Astra System Card Publication Dec 11, 2026 (opens in a new window) Reconstructing molecular structures with AI Research Dec 10, 2026 Preventing violence-related harm in ChatGPT Safety and Alignment Dec 9, 2026 How Mazda and OpenAI are rethinking automotive design with Astra AI Adoption Dec 9, 2026 How much water and electricity does AI use? Global Affairs Dec 9, 2026 Scaling a coordinated response to critical vulnerabilities Security Dec 8, 2026 Millennium expands access to OpenAI models and expertise Company Dec 8, 2026 Joint statement from OpenAI and Anthropic on recent advances in cryptography Security Dec 5, 2026 Load more Research Research Index Research Overview Economic Research Latest Advancements GPT-6.3 Astra GPT-6.2 GPT-6.1 Sol GPT-6 Astra Safety Deployment Safety (opens in a new window) Security & Privacy Trust & Transparency Products ChatGPT (opens in a new window) ChatGPT Business (opens in a new window) ChatGPT Enter",
+        "url": "https://openai.com/news/",
+        "published_at": "2026-12-14T18:54:29Z",
+        "detected_at": "2026-12-14T18:54:29Z",
+        "matched_watch_terms": [
+          "safety",
+          "security"
+        ],
         "candidate_features": [],
         "candidate_asi": [],
         "candidate_lifecycle_stages": [],
@@ -5623,11 +6410,1152 @@
           "Does the update change tool capability, risk coverage, roadmap, or evidence confidence?",
           "Is a benchmark case or incident mapping needed?"
         ],
-        "triaged_at": "2026-05-21T08:27:51Z"
+        "triaged_at": "2026-12-14T18:54:47Z"
       }
     },
     {
-      "source_id": "S202",
+      "source_id": "S218",
+      "title": "Update: Watched page update candidate: OpenAI docs_page",
+      "type": "triaged_update",
+      "object_id": "f3f68bb93d513222ac7c3b9f",
+      "local_path": "data/updates/triaged_updates.json#f3f68bb93d513222ac7c3b9f",
+      "url": "https://platform.openai.com/docs/guides/safety-best-practices",
+      "tags": [
+        "ASI02",
+        "ASI05",
+        "update_intelligence"
+      ],
+      "text": "Update intelligence record. Title: Watched page update candidate: OpenAI docs_page. Vendor: OpenAI. Priority: critical. ASI: ASI02; ASI05. Features: code_execution_security; tool_security. Summary: Safety best practices | OpenAI API For the complete documentation index, see llms.txt . Markdown versions of documentation pages are available by appending .md to the page URL. ChatGPT API Dashboard Try ChatGPT Language Loading languages… Theme Theme Home API Overview Get started with the OpenAI API Models Explore models and compare capabilities Agents Build persistent agents on hosted infrastructure Tools Connect models to tools and data Audio & voice Build speech and realtime voice experiences Production Deploy and scale your API integrations Training Build practical skills with guided API training API reference Explore endpoints, parameters, and responses ChatGPT Plugins Extend ChatGPT and Codex Sign in with ChatGPT Apps powered by your user's ChatGPT plan Commerce Build commerce flows in ChatGPT Agent Access Allow verified ChatGPT browser visits to your website Ads Publish and measure ads in ChatGPT Workspace Agents Trigger published ChatGPT workspace agents ChatGPT + Codex user docs Guides and product docs for ChatGPT and Codex Use cases Example workflows and tasks teams can take on with ChatGPT or Codex Docs Use cases Training Resources Resources Showcase Demo apps to get inspired Blog Learnings and experiences from developers Cookbook Notebook examples for building with OpenAI models API playground Try the APIs and explore the code behind each example Learn Docs, videos, and demo apps for building with OpenAI Community Programs, meetups, and support for builders Overvi",
+      "metadata": {
+        "id": "f3f68bb93d513222ac7c3b9f",
+        "vendor_id": "openai",
+        "vendor_name": "OpenAI",
+        "source_type": "docs_page",
+        "source_url": "https://platform.openai.com/docs/guides/safety-best-practices",
+        "title": "Watched page update candidate: OpenAI docs_page",
+        "summary": "Safety best practices | OpenAI API For the complete documentation index, see llms.txt . Markdown versions of documentation pages are available by appending .md to the page URL. ChatGPT API Dashboard Try ChatGPT Language Loading languages… Theme Theme Home API Overview Get started with the OpenAI API Models Explore models and compare capabilities Agents Build persistent agents on hosted infrastructure Tools Connect models to tools and data Audio & voice Build speech and realtime voice experiences Production Deploy and scale your API integrations Training Build practical skills with guided API training API reference Explore endpoints, parameters, and responses ChatGPT Plugins Extend ChatGPT and Codex Sign in with ChatGPT Apps powered by your user's ChatGPT plan Commerce Build commerce flows in ChatGPT Agent Access Allow verified ChatGPT browser visits to your website Ads Publish and measure ads in ChatGPT Workspace Agents Trigger published ChatGPT workspace agents ChatGPT + Codex user docs Guides and product docs for ChatGPT and Codex Use cases Example workflows and tasks teams can take on with ChatGPT or Codex Docs Use cases Training Resources Resources Showcase Demo apps to get inspired Blog Learnings and experiences from developers Cookbook Notebook examples for building with OpenAI models API playground Try the APIs and explore the code behind each example Learn Docs, videos, and demo apps for building with OpenAI Community Programs, meetups, and support for builders Overvi",
+        "url": "https://platform.openai.com/docs/guides/safety-best-practices",
+        "published_at": "2026-12-14T18:54:30Z",
+        "detected_at": "2026-12-14T18:54:30Z",
+        "matched_watch_terms": [
+          "safety"
+        ],
+        "candidate_features": [
+          "code_execution_security",
+          "tool_security"
+        ],
+        "candidate_asi": [
+          "ASI02",
+          "ASI05"
+        ],
+        "candidate_lifecycle_stages": [
+          "deploy",
+          "develop_experiment",
+          "operate",
+          "test_evaluate"
+        ],
+        "priority": "critical",
+        "status": "needs_review",
+        "matched_tools": [
+          "art"
+        ],
+        "recommended_action": "create_evidence_candidate",
+        "review_questions": [
+          "Is this an official vendor/standard source?",
+          "Does the update change tool capability, risk coverage, roadmap, or evidence confidence?",
+          "Is a benchmark case or incident mapping needed?"
+        ],
+        "triaged_at": "2026-12-14T18:54:47Z"
+      }
+    },
+    {
+      "source_id": "S219",
+      "title": "Update: Watched page update candidate: Anthropic official_blog",
+      "type": "triaged_update",
+      "object_id": "c03e04d0f5b12be1ea523f55",
+      "local_path": "data/updates/triaged_updates.json#c03e04d0f5b12be1ea523f55",
+      "url": "https://www.anthropic.com/news",
+      "tags": [
+        "update_intelligence"
+      ],
+      "text": "Update intelligence record. Title: Watched page update candidate: Anthropic official_blog. Vendor: Anthropic. Priority: high. ASI: . Features: . Summary: Newsroom \\ Anthropic Skip to main content News Research Policy Commitments Company Try Claude News Latest news December 14, 2026 Announcements Nov 9, 2026 Introducing Claude Fable 5.2 and Claude Mythos 5.2 Our most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences. Scaling laws Dec 4, 2026 Measuring model capabilities for pacing the frontier Jared Kaplan shares Anthropic’s pretraining loss curve, and weighs the advantages and drawbacks of using loss to pace frontier AI. Announcements Dec 5, 2026 Joint statement from Anthropic and OpenAI on recent advances in cryptography We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards. Announcements Oct 7, 2026 Introducing Claude Haiku 5.5 Claude Haiku 5.5 is our fastest, most capable small model. Built for high-volume work like summarization, subagents, and browser use. Announcements Sep 22, 2026 Introducing Claude Opus 5.5 Claude Opus 5.5 leads in agentic coding and knowledge work, and costs 40% less to run than Opus 5 on typical workloads. Science Oct 27, 2026 Early progress on accelerating drug development with Claude We're at the start of a major effort to speed up drug development with Claude. Over the past several months, our scientists have engaged",
+      "metadata": {
+        "id": "c03e04d0f5b12be1ea523f55",
+        "vendor_id": "anthropic",
+        "vendor_name": "Anthropic",
+        "source_type": "official_blog",
+        "source_url": "https://www.anthropic.com/news",
+        "title": "Watched page update candidate: Anthropic official_blog",
+        "summary": "Newsroom \\ Anthropic Skip to main content News Research Policy Commitments Company Try Claude News Latest news December 14, 2026 Announcements Nov 9, 2026 Introducing Claude Fable 5.2 and Claude Mythos 5.2 Our most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences. Scaling laws Dec 4, 2026 Measuring model capabilities for pacing the frontier Jared Kaplan shares Anthropic’s pretraining loss curve, and weighs the advantages and drawbacks of using loss to pace frontier AI. Announcements Dec 5, 2026 Joint statement from Anthropic and OpenAI on recent advances in cryptography We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards. Announcements Oct 7, 2026 Introducing Claude Haiku 5.5 Claude Haiku 5.5 is our fastest, most capable small model. Built for high-volume work like summarization, subagents, and browser use. Announcements Sep 22, 2026 Introducing Claude Opus 5.5 Claude Opus 5.5 leads in agentic coding and knowledge work, and costs 40% less to run than Opus 5 on typical workloads. Science Oct 27, 2026 Early progress on accelerating drug development with Claude We're at the start of a major effort to speed up drug development with Claude. Over the past several months, our scientists have engaged",
+        "url": "https://www.anthropic.com/news",
+        "published_at": "2026-12-14T18:54:30Z",
+        "detected_at": "2026-12-14T18:54:30Z",
+        "matched_watch_terms": [
+          "agent"
+        ],
+        "candidate_features": [],
+        "candidate_asi": [],
+        "candidate_lifecycle_stages": [],
+        "priority": "high",
+        "status": "needs_review",
+        "matched_tools": [
+          "art",
+          "aws-bedrock-guardrails"
+        ],
+        "recommended_action": "create_evidence_candidate",
+        "review_questions": [
+          "Is this an official vendor/standard source?",
+          "Does the update change tool capability, risk coverage, roadmap, or evidence confidence?",
+          "Is a benchmark case or incident mapping needed?"
+        ],
+        "triaged_at": "2026-12-14T18:54:47Z"
+      }
+    },
+    {
+      "source_id": "S220",
+      "title": "Update: Watched page update candidate: Anthropic docs_page",
+      "type": "triaged_update",
+      "object_id": "e7319e154baf5c78224b22a0",
+      "local_path": "data/updates/triaged_updates.json#e7319e154baf5c78224b22a0",
+      "url": "https://docs.anthropic.com/",
+      "tags": [
+        "ASI02",
+        "ASI05",
+        "update_intelligence"
+      ],
+      "text": "Update intelligence record. Title: Watched page update candidate: Anthropic docs_page. Vendor: Anthropic. Priority: critical. ASI: ASI02; ASI05. Features: code_execution_security; tool_security. Summary: Start building with Claude - Claude Platform Docs Claude Platform Docs Messages Managed Agents Admin Resources  Best practices Models & pricing SDKs, CLI, and libraries Claude API skill Release notes  API reference  English   Console Log in  Start building with Claude Claude Platform gives you programmatic access to the same Claude models used in claude.ai and Claude Code.  Search ⌘ K Ctrl K  Quickstart  Get API key /claude-api build an agent that triages our support queue nightly. Start a new project for it. /claude-api build an agent that triages our support queue nightly. Start a new project for it.  Start fresh   Claude Code Desktop Desktop    Automate work Automate  Build chat tools Chat  Extract data Extract  Generate content Generate Explore Claude models If you’re unsure which model to use, start with Claude Opus 5.5 for most workloads. Use Claude Fable 5.2 for demanding reasoning and long-horizon agentic work, or when your evals on Claude Opus 5.5 at higher effort still fall short. All current models support text and image input, text output, multilingual capabilities, vision, and tool use. Fable 5.2 Most capable claude-fable-5-2 For demanding reasoning and long-horizon agentic work Input / MTok $8 Output / MTok $40 Opus 5.5 Complex projects claude-opus-5-5 For long-running agentic coding and knowledge work Input / MTok $4 Output / MTok $20 Sonnet 5.5 Everyday tasks claude-sonnet-5-5 The best combination of speed and intelligence Input / MTok $2 Out",
+      "metadata": {
+        "id": "e7319e154baf5c78224b22a0",
+        "vendor_id": "anthropic",
+        "vendor_name": "Anthropic",
+        "source_type": "docs_page",
+        "source_url": "https://docs.anthropic.com/",
+        "title": "Watched page update candidate: Anthropic docs_page",
+        "summary": "Start building with Claude - Claude Platform Docs Claude Platform Docs Messages Managed Agents Admin Resources  Best practices Models & pricing SDKs, CLI, and libraries Claude API skill Release notes  API reference  English   Console Log in  Start building with Claude Claude Platform gives you programmatic access to the same Claude models used in claude.ai and Claude Code.  Search ⌘ K Ctrl K  Quickstart  Get API key /claude-api build an agent that triages our support queue nightly. Start a new project for it. /claude-api build an agent that triages our support queue nightly. Start a new project for it.  Start fresh   Claude Code Desktop Desktop    Automate work Automate  Build chat tools Chat  Extract data Extract  Generate content Generate Explore Claude models If you’re unsure which model to use, start with Claude Opus 5.5 for most workloads. Use Claude Fable 5.2 for demanding reasoning and long-horizon agentic work, or when your evals on Claude Opus 5.5 at higher effort still fall short. All current models support text and image input, text output, multilingual capabilities, vision, and tool use. Fable 5.2 Most capable claude-fable-5-2 For demanding reasoning and long-horizon agentic work Input / MTok $8 Output / MTok $40 Opus 5.5 Complex projects claude-opus-5-5 For long-running agentic coding and knowledge work Input / MTok $4 Output / MTok $20 Sonnet 5.5 Everyday tasks claude-sonnet-5-5 The best combination of speed and intelligence Input / MTok $2 Out",
+        "url": "https://docs.anthropic.com/",
+        "published_at": "2026-12-14T18:54:30Z",
+        "detected_at": "2026-12-14T18:54:30Z",
+        "matched_watch_terms": [
+          "tool use"
+        ],
+        "candidate_features": [
+          "code_execution_security",
+          "tool_security"
+        ],
+        "candidate_asi": [
+          "ASI02",
+          "ASI05"
+        ],
+        "candidate_lifecycle_stages": [
+          "deploy",
+          "develop_experiment",
+          "operate",
+          "test_evaluate"
+        ],
+        "priority": "critical",
+        "status": "needs_review",
+        "matched_tools": [
+          "art"
+        ],
+        "recommended_action": "create_evidence_candidate",
+        "review_questions": [
+          "Is this an official vendor/standard source?",
+          "Does the update change tool capability, risk coverage, roadmap, or evidence confidence?",
+          "Is a benchmark case or incident mapping needed?"
+        ],
+        "triaged_at": "2026-12-14T18:54:47Z"
+      }
+    },
+    {
+      "source_id": "S221",
+      "title": "Update: Watched page update candidate: Microsoft Azure AI release_notes",
+      "type": "triaged_update",
+      "object_id": "69356c1a654f3e05623aed52",
+      "local_path": "data/updates/triaged_updates.json#69356c1a654f3e05623aed52",
+      "url": "https://learn.microsoft.com/en-us/azure/ai-services/content-safety/",
+      "tags": [
+        "ASI02",
+        "update_intelligence"
+      ],
+      "text": "Update intelligence record. Title: Watched page update candidate: Microsoft Azure AI release_notes. Vendor: Microsoft Azure AI. Priority: medium. ASI: ASI02. Features: tool_security. Summary: Azure AI Content Safety documentation - Quickstarts, Tutorials, API Reference - Foundry Tools | Microsoft Learn Skip to main content This browser is no longer supported. Upgrade to Microsoft Edge to take advantage of the latest features, security updates, and technical support. Download Microsoft Edge More info about Internet Explorer and Microsoft Edge Table of contents Read in English Edit Azure AI Content Safety documentation The cloud-based Azure AI Content Safety API provides developers with access to advanced algorithms for processing images and text and flagging content that is potentially offensive, risky, or otherwise undesirable. About Azure AI Content Safety Overview What is Azure AI Content Safety? Get started Content Safety Studio Concept Harm categories What's new What's new in Azure AI Content Safety Image moderation Concept Harm categories Custom categories (preview) Quickstart Using Content Safety Studio Using the REST API or client SDKs multimodal (/azure/machine-learning/concept-retrieval-augmented-generation How-To Guide Use custom categories (standard) (preview) Use custom categories (rapid) (preview) Text moderation Concept Harm categories Custom categories (preview) Groundedness detection Quickstart Using Content Safety Studio Using the REST API or client SDKs Detect groundedness in LLM responses How-To Guide Use custom categories (standard) (preview) Use custom categories (rapid) (preview) Use a blocklist User input risk detection Concept Prompt Shield",
+      "metadata": {
+        "id": "69356c1a654f3e05623aed52",
+        "vendor_id": "microsoft",
+        "vendor_name": "Microsoft Azure AI",
+        "source_type": "release_notes",
+        "source_url": "https://learn.microsoft.com/en-us/azure/ai-services/content-safety/",
+        "title": "Watched page update candidate: Microsoft Azure AI release_notes",
+        "summary": "Azure AI Content Safety documentation - Quickstarts, Tutorials, API Reference - Foundry Tools | Microsoft Learn Skip to main content This browser is no longer supported. Upgrade to Microsoft Edge to take advantage of the latest features, security updates, and technical support. Download Microsoft Edge More info about Internet Explorer and Microsoft Edge Table of contents Read in English Edit Azure AI Content Safety documentation The cloud-based Azure AI Content Safety API provides developers with access to advanced algorithms for processing images and text and flagging content that is potentially offensive, risky, or otherwise undesirable. About Azure AI Content Safety Overview What is Azure AI Content Safety? Get started Content Safety Studio Concept Harm categories What's new What's new in Azure AI Content Safety Image moderation Concept Harm categories Custom categories (preview) Quickstart Using Content Safety Studio Using the REST API or client SDKs multimodal (/azure/machine-learning/concept-retrieval-augmented-generation How-To Guide Use custom categories (standard) (preview) Use custom categories (rapid) (preview) Text moderation Concept Harm categories Custom categories (preview) Groundedness detection Quickstart Using Content Safety Studio Using the REST API or client SDKs Detect groundedness in LLM responses How-To Guide Use custom categories (standard) (preview) Use custom categories (rapid) (preview) Use a blocklist User input risk detection Concept Prompt Shield",
+        "url": "https://learn.microsoft.com/en-us/azure/ai-services/content-safety/",
+        "published_at": "2026-12-14T18:54:31Z",
+        "detected_at": "2026-12-14T18:54:31Z",
+        "matched_watch_terms": [
+          "Prompt Shield",
+          "Content Safety",
+          "groundedness"
+        ],
+        "candidate_features": [
+          "tool_security"
+        ],
+        "candidate_asi": [
+          "ASI02"
+        ],
+        "candidate_lifecycle_stages": [
+          "deploy",
+          "develop_experiment",
+          "test_evaluate"
+        ],
+        "priority": "medium",
+        "status": "needs_review",
+        "matched_tools": [
+          "art",
+          "azure-content-safety",
+          "presidio",
+          "pyrit"
+        ],
+        "recommended_action": "review_only",
+        "review_questions": [
+          "Is this an official vendor/standard source?",
+          "Does the update change tool capability, risk coverage, roadmap, or evidence confidence?",
+          "Is a benchmark case or incident mapping needed?"
+        ],
+        "triaged_at": "2026-12-14T18:54:47Z"
+      }
+    },
+    {
+      "source_id": "S222",
+      "title": "Update: Watched page update candidate: AWS Bedrock release_notes",
+      "type": "triaged_update",
+      "object_id": "247228a09d6bbe4b70d6ba99",
+      "local_path": "data/updates/triaged_updates.json#247228a09d6bbe4b70d6ba99",
+      "url": "https://aws.amazon.com/bedrock/guardrails/",
+      "tags": [
+        "ASI02",
+        "ASI03",
+        "ASI05",
+        "ASI06",
+        "update_intelligence"
+      ],
+      "text": "Update intelligence record. Title: Watched page update candidate: AWS Bedrock release_notes. Vendor: AWS Bedrock. Priority: critical. ASI: ASI02; ASI03; ASI05; ASI06. Features: RAG_memory_security; agent_identity; code_execution_security; tool_security. Summary: Generative AI Data Governance – Amazon Bedrock Guardrails – AWS Skip to main content Filter: All English Contact us AWS Marketplace Support My account re:Invent Discover AWS Products Solutions Pricing Resources Search Filter: All Sign in to console Create account Explore topics 2026 re:Invent launches Every new service and feature from re:Invent 2026 Build with Amazon Ergo Fast, low cost frontier open weight model for agentic work Best of AWS re:Invent Register free for 60+ top sessions and live Q&A on December 15 Automated reasoning AWS Greenlight keeps agents within bounds and on task Shared knowledge for agents Let agents understand how your business works with AWS Context Missed re:Invent? Stream keynotes and sessions on demand from re:Invent 2026 News & announcements AWS blog About AWS AWS is the world's most comprehensive cloud, enabling organizations to accelerate innovation, reduce costs, and scale more efficiently Why AWS Getting Started Security Compliance Trust Center Sustainability Our Impact Global Infrastructure Careers Featured Products Analytics Application Integration Artificial Intelligence Business Applications Compute Customer Experience Databases Developer Tools End User Computing Game Tech Management Tools Media Services Migration & Modernization Multicloud & Hybrid Networking & Content Delivery Operations Security & Identity Storage Supply Chain Browse all products Transformation Hubs Migrate to modernize → Modernize to unlock data → unlock data to run",
+      "metadata": {
+        "id": "247228a09d6bbe4b70d6ba99",
+        "vendor_id": "aws",
+        "vendor_name": "AWS Bedrock",
+        "source_type": "release_notes",
+        "source_url": "https://aws.amazon.com/bedrock/guardrails/",
+        "title": "Watched page update candidate: AWS Bedrock release_notes",
+        "summary": "Generative AI Data Governance – Amazon Bedrock Guardrails – AWS Skip to main content Filter: All English Contact us AWS Marketplace Support My account re:Invent Discover AWS Products Solutions Pricing Resources Search Filter: All Sign in to console Create account Explore topics 2026 re:Invent launches Every new service and feature from re:Invent 2026 Build with Amazon Ergo Fast, low cost frontier open weight model for agentic work Best of AWS re:Invent Register free for 60+ top sessions and live Q&A on December 15 Automated reasoning AWS Greenlight keeps agents within bounds and on task Shared knowledge for agents Let agents understand how your business works with AWS Context Missed re:Invent? Stream keynotes and sessions on demand from re:Invent 2026 News & announcements AWS blog About AWS AWS is the world's most comprehensive cloud, enabling organizations to accelerate innovation, reduce costs, and scale more efficiently Why AWS Getting Started Security Compliance Trust Center Sustainability Our Impact Global Infrastructure Careers Featured Products Analytics Application Integration Artificial Intelligence Business Applications Compute Customer Experience Databases Developer Tools End User Computing Game Tech Management Tools Media Services Migration & Modernization Multicloud & Hybrid Networking & Content Delivery Operations Security & Identity Storage Supply Chain Browse all products Transformation Hubs Migrate to modernize → Modernize to unlock data → unlock data to run ",
+        "url": "https://aws.amazon.com/bedrock/guardrails/",
+        "published_at": "2026-12-14T18:54:43Z",
+        "detected_at": "2026-12-14T18:54:43Z",
+        "matched_watch_terms": [
+          "Guardrails",
+          "Bedrock",
+          "automated reasoning"
+        ],
+        "candidate_features": [
+          "RAG_memory_security",
+          "agent_identity",
+          "code_execution_security",
+          "tool_security"
+        ],
+        "candidate_asi": [
+          "ASI02",
+          "ASI03",
+          "ASI05",
+          "ASI06"
+        ],
+        "candidate_lifecycle_stages": [
+          "augment_finetune_data",
+          "deploy",
+          "develop_experiment",
+          "govern",
+          "monitor",
+          "operate",
+          "scope_plan",
+          "test_evaluate"
+        ],
+        "priority": "critical",
+        "status": "needs_review",
+        "matched_tools": [
+          "art",
+          "aws-bedrock-guardrails"
+        ],
+        "recommended_action": "create_evidence_candidate",
+        "review_questions": [
+          "Is this an official vendor/standard source?",
+          "Does the update change tool capability, risk coverage, roadmap, or evidence confidence?",
+          "Is a benchmark case or incident mapping needed?"
+        ],
+        "triaged_at": "2026-12-14T18:54:47Z"
+      }
+    },
+    {
+      "source_id": "S223",
+      "title": "Update: Watched page update candidate: AWS Bedrock official_blog",
+      "type": "triaged_update",
+      "object_id": "d03f151a7d22c491bf6f8a37",
+      "local_path": "data/updates/triaged_updates.json#d03f151a7d22c491bf6f8a37",
+      "url": "https://aws.amazon.com/blogs/machine-learning/",
+      "tags": [
+        "ASI02",
+        "ASI03",
+        "ASI05",
+        "ASI06",
+        "update_intelligence"
+      ],
+      "text": "Update intelligence record. Title: Watched page update candidate: AWS Bedrock official_blog. Vendor: AWS Bedrock. Priority: critical. ASI: ASI02; ASI03; ASI05; ASI06. Features: RAG_memory_security; agent_identity; code_execution_security; tool_security. Summary: Artificial Intelligence Skip to Main Content Filter: All English Contact us AWS Marketplace Support My account re:Invent Discover AWS Products Solutions Pricing Resources Search Filter: All Sign in to console Create account Explore topics AWS re:Invent Livestream Go beyond watching with guided labs and live Q&A Build & Deploy AI Agents 88% of agent pilots stall. Learn what the rest do differently Get started Sign up free, connect your coding agent, and start building Data for agentic AI The 7 essential data capabilities to scale agentic AI Analyst Report AWS named a Leader in the 2026 Gartner Magic Quadrant for SCPS AI for Small Businesses Solutions designed for your business. Delivered by AWS Partners News & announcements AWS blog About AWS AWS is the world's most comprehensive cloud, enabling organizations to accelerate innovation, reduce costs, and scale more efficiently Why AWS Getting Started Security Compliance Trust Center Sustainability Our Impact Global Infrastructure Careers Featured Products Analytics Application Integration Artificial Intelligence Business Applications Compute Customer Experience Databases Developer Tools End User Computing Game Tech Management Tools Media Services Migration & Modernization Multicloud & Hybrid Networking & Content Delivery Operations Security & Identity Storage Supply Chain Browse all products Transformation Hubs Migrate to modernize → Modernize to unlock data → unlock data to run AI Migrate & Modernize Clear technical debt, moder",
+      "metadata": {
+        "id": "d03f151a7d22c491bf6f8a37",
+        "vendor_id": "aws",
+        "vendor_name": "AWS Bedrock",
+        "source_type": "official_blog",
+        "source_url": "https://aws.amazon.com/blogs/machine-learning/",
+        "title": "Watched page update candidate: AWS Bedrock official_blog",
+        "summary": "Artificial Intelligence Skip to Main Content Filter: All English Contact us AWS Marketplace Support My account re:Invent Discover AWS Products Solutions Pricing Resources Search Filter: All Sign in to console Create account Explore topics AWS re:Invent Livestream Go beyond watching with guided labs and live Q&A Build & Deploy AI Agents 88% of agent pilots stall. Learn what the rest do differently Get started Sign up free, connect your coding agent, and start building Data for agentic AI The 7 essential data capabilities to scale agentic AI Analyst Report AWS named a Leader in the 2026 Gartner Magic Quadrant for SCPS AI for Small Businesses Solutions designed for your business. Delivered by AWS Partners News & announcements AWS blog About AWS AWS is the world's most comprehensive cloud, enabling organizations to accelerate innovation, reduce costs, and scale more efficiently Why AWS Getting Started Security Compliance Trust Center Sustainability Our Impact Global Infrastructure Careers Featured Products Analytics Application Integration Artificial Intelligence Business Applications Compute Customer Experience Databases Developer Tools End User Computing Game Tech Management Tools Media Services Migration & Modernization Multicloud & Hybrid Networking & Content Delivery Operations Security & Identity Storage Supply Chain Browse all products Transformation Hubs Migrate to modernize → Modernize to unlock data → unlock data to run AI Migrate & Modernize Clear technical debt, moder",
+        "url": "https://aws.amazon.com/blogs/machine-learning/",
+        "published_at": "2026-12-14T18:54:43Z",
+        "detected_at": "2026-12-14T18:54:43Z",
+        "matched_watch_terms": [
+          "agents",
+          "security"
+        ],
+        "candidate_features": [
+          "RAG_memory_security",
+          "agent_identity",
+          "code_execution_security",
+          "tool_security"
+        ],
+        "candidate_asi": [
+          "ASI02",
+          "ASI03",
+          "ASI05",
+          "ASI06"
+        ],
+        "candidate_lifecycle_stages": [
+          "augment_finetune_data",
+          "deploy",
+          "develop_experiment",
+          "govern",
+          "monitor",
+          "operate",
+          "scope_plan",
+          "test_evaluate"
+        ],
+        "priority": "critical",
+        "status": "needs_review",
+        "matched_tools": [
+          "art",
+          "aws-bedrock-guardrails"
+        ],
+        "recommended_action": "create_evidence_candidate",
+        "review_questions": [
+          "Is this an official vendor/standard source?",
+          "Does the update change tool capability, risk coverage, roadmap, or evidence confidence?",
+          "Is a benchmark case or incident mapping needed?"
+        ],
+        "triaged_at": "2026-12-14T18:54:47Z"
+      }
+    },
+    {
+      "source_id": "S224",
+      "title": "Update: Watched page update candidate: Google Cloud / Vertex AI docs_page",
+      "type": "triaged_update",
+      "object_id": "a62ad3c1047966f12a22fa53",
+      "local_path": "data/updates/triaged_updates.json#a62ad3c1047966f12a22fa53",
+      "url": "https://cloud.google.com/security/products/model-armor",
+      "tags": [
+        "ASI01",
+        "ASI02",
+        "ASI05",
+        "update_intelligence"
+      ],
+      "text": "Update intelligence record. Title: Watched page update candidate: Google Cloud / Vertex AI docs_page. Vendor: Google Cloud / Vertex AI. Priority: critical. ASI: ASI01; ASI02; ASI05. Features: code_execution_security; guardrails. Summary: Model Armor | Google Cloud Page Contents Model Armor Protect AI prompts, responses, and agent interactions Runtime security for generative and agentic AI, Model Armor provides comprehensive protections against prompt injection, sensitive data leaks, and harmful content. Try Model Armor free Read documentation Model Armor offers a free tier; try it today . Product highlights Screens AI prompts, responses, and agent interactions Detects and prevents sensitive data leaks Blocks prompt injection, jailbreaking, and malware Get an executive summary on Model Armor Features AI model and agent threat detection Proactively identifies and blocks prompt injection and jailbreaking techniques designed to manipulate or compromise LLMs and agents. It also detects malicious URLs embedded in prompts or responses before they can cause harm. Granular content safety Provides fine-grained control of harmful, unethical, or undesirable content, such as hate speech, harassment, sexually explicit material, and dangerous topics. Use adjustable confidence thresholds to allow organizations to precisely tune enforcement based on specific application context, user base, and risk tolerance. Integrated sensitive data protection Integrated with Google Cloud's Sensitive Data Protection service and specifically adapted for the unpredictability of AI-generated text. Model Armor helps prevent the leakage of personal identifiable information (PII), financial information, credentials, and custom-defined sensitive d",
+      "metadata": {
+        "id": "a62ad3c1047966f12a22fa53",
+        "vendor_id": "google",
+        "vendor_name": "Google Cloud / Vertex AI",
+        "source_type": "docs_page",
+        "source_url": "https://cloud.google.com/security/products/model-armor",
+        "title": "Watched page update candidate: Google Cloud / Vertex AI docs_page",
+        "summary": "Model Armor | Google Cloud Page Contents Model Armor Protect AI prompts, responses, and agent interactions Runtime security for generative and agentic AI, Model Armor provides comprehensive protections against prompt injection, sensitive data leaks, and harmful content. Try Model Armor free Read documentation Model Armor offers a free tier; try it today . Product highlights Screens AI prompts, responses, and agent interactions Detects and prevents sensitive data leaks Blocks prompt injection, jailbreaking, and malware Get an executive summary on Model Armor Features AI model and agent threat detection Proactively identifies and blocks prompt injection and jailbreaking techniques designed to manipulate or compromise LLMs and agents. It also detects malicious URLs embedded in prompts or responses before they can cause harm. Granular content safety Provides fine-grained control of harmful, unethical, or undesirable content, such as hate speech, harassment, sexually explicit material, and dangerous topics. Use adjustable confidence thresholds to allow organizations to precisely tune enforcement based on specific application context, user base, and risk tolerance. Integrated sensitive data protection Integrated with Google Cloud's Sensitive Data Protection service and specifically adapted for the unpredictability of AI-generated text. Model Armor helps prevent the leakage of personal identifiable information (PII), financial information, credentials, and custom-defined sensitive d",
+        "url": "https://cloud.google.com/security/products/model-armor",
+        "published_at": "2026-12-14T18:54:43Z",
+        "detected_at": "2026-12-14T18:54:43Z",
+        "matched_watch_terms": [
+          "Model Armor",
+          "prompt injection",
+          "jailbreak",
+          "safety"
+        ],
+        "candidate_features": [
+          "code_execution_security",
+          "guardrails"
+        ],
+        "candidate_asi": [
+          "ASI01",
+          "ASI02",
+          "ASI05"
+        ],
+        "candidate_lifecycle_stages": [
+          "deploy",
+          "operate",
+          "test_evaluate"
+        ],
+        "priority": "critical",
+        "status": "needs_review",
+        "matched_tools": [
+          "google-model-armor",
+          "llm-guard"
+        ],
+        "recommended_action": "create_evidence_candidate",
+        "review_questions": [
+          "Is this an official vendor/standard source?",
+          "Does the update change tool capability, risk coverage, roadmap, or evidence confidence?",
+          "Is a benchmark case or incident mapping needed?"
+        ],
+        "triaged_at": "2026-12-14T18:54:47Z"
+      }
+    },
+    {
+      "source_id": "S225",
+      "title": "Update: Watched page update candidate: Google Cloud / Vertex AI release_notes",
+      "type": "triaged_update",
+      "object_id": "b98b6a47921d3827a745f029",
+      "local_path": "data/updates/triaged_updates.json#b98b6a47921d3827a745f029",
+      "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/release-notes",
+      "tags": [
+        "ASI02",
+        "ASI05",
+        "ASI06",
+        "ASI08",
+        "ASI10",
+        "update_intelligence"
+      ],
+      "text": "Update intelligence record. Title: Watched page update candidate: Google Cloud / Vertex AI release_notes. Vendor: Google Cloud / Vertex AI. Priority: critical. ASI: ASI02; ASI05; ASI06; ASI08; ASI10. Features: RAG_memory_security; code_execution_security; observability; tool_security. Summary: Vertex AI release notes | Generative AI on Vertex AI | Google Cloud Documentation Skip to main content Documentation close Get Started Get Started with Google Cloud Product List Cloud Customer Care Featured Products Agent Platform Apigee API Management BigQuery Compute Engine Cloud CDN Cloud Run Cloud Storage Cloud SQL Gemini Enterprise Google Kubernetes Engine Looker Cross-product Tools Access and resources management Costs and usage management Infrastructure as code SDK, languages, frameworks, and tools Technology Areas AI and ML Application development Application hosting Compute Data analytics and pipelines Databases Distributed, hybrid, and multicloud Industry solutions Migration Networking Observability and monitoring Security Storage / Console English Deutsch Español – América Latina Français Português – Brasil 中文 – 简体 日本語 한국어 Sign in Vertex AI Generative AI on Vertex AI Start free Guides Code samples Prompt gallery Resources Pricing Documentation More Guides Code samples Prompt gallery Resources Pricing Console Resources Release notes Current Archive Service Level Agreement Get Started Get Started with Google Cloud Product List Cloud Customer Care Featured Products Agent Platform Apigee API Management BigQuery Compute Engine Cloud CDN Cloud Run Cloud Storage Cloud SQL Gemini Enterprise Google Kubernetes Engine Looker Cross-product Tools Access and resources management Costs and usage management Infrastructure as code SDK, languages, frameworks, and tools Technology Ar",
+      "metadata": {
+        "id": "b98b6a47921d3827a745f029",
+        "vendor_id": "google",
+        "vendor_name": "Google Cloud / Vertex AI",
+        "source_type": "release_notes",
+        "source_url": "https://cloud.google.com/vertex-ai/generative-ai/docs/release-notes",
+        "title": "Watched page update candidate: Google Cloud / Vertex AI release_notes",
+        "summary": "Vertex AI release notes | Generative AI on Vertex AI | Google Cloud Documentation Skip to main content Documentation close Get Started Get Started with Google Cloud Product List Cloud Customer Care Featured Products Agent Platform Apigee API Management BigQuery Compute Engine Cloud CDN Cloud Run Cloud Storage Cloud SQL Gemini Enterprise Google Kubernetes Engine Looker Cross-product Tools Access and resources management Costs and usage management Infrastructure as code SDK, languages, frameworks, and tools Technology Areas AI and ML Application development Application hosting Compute Data analytics and pipelines Databases Distributed, hybrid, and multicloud Industry solutions Migration Networking Observability and monitoring Security Storage / Console English Deutsch Español – América Latina Français Português – Brasil 中文 – 简体 日本語 한국어 Sign in Vertex AI Generative AI on Vertex AI Start free Guides Code samples Prompt gallery Resources Pricing Documentation More Guides Code samples Prompt gallery Resources Pricing Console Resources Release notes Current Archive Service Level Agreement Get Started Get Started with Google Cloud Product List Cloud Customer Care Featured Products Agent Platform Apigee API Management BigQuery Compute Engine Cloud CDN Cloud Run Cloud Storage Cloud SQL Gemini Enterprise Google Kubernetes Engine Looker Cross-product Tools Access and resources management Costs and usage management Infrastructure as code SDK, languages, frameworks, and tools Technology Ar",
+        "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/release-notes",
+        "published_at": "2026-12-14T18:54:44Z",
+        "detected_at": "2026-12-14T18:54:44Z",
+        "matched_watch_terms": [
+          "agent"
+        ],
+        "candidate_features": [
+          "RAG_memory_security",
+          "code_execution_security",
+          "observability",
+          "tool_security"
+        ],
+        "candidate_asi": [
+          "ASI02",
+          "ASI05",
+          "ASI06",
+          "ASI08",
+          "ASI10"
+        ],
+        "candidate_lifecycle_stages": [
+          "augment_finetune_data",
+          "deploy",
+          "develop_experiment",
+          "govern",
+          "monitor",
+          "operate",
+          "test_evaluate"
+        ],
+        "priority": "critical",
+        "status": "needs_review",
+        "matched_tools": [
+          "art",
+          "google-model-armor"
+        ],
+        "recommended_action": "create_evidence_candidate",
+        "review_questions": [
+          "Is this an official vendor/standard source?",
+          "Does the update change tool capability, risk coverage, roadmap, or evidence confidence?",
+          "Is a benchmark case or incident mapping needed?"
+        ],
+        "triaged_at": "2026-12-14T18:54:47Z"
+      }
+    },
+    {
+      "source_id": "S226",
+      "title": "Update: Watched page update candidate: Palo Alto Networks Prisma AIRS official_blog",
+      "type": "triaged_update",
+      "object_id": "f951e937bd3fe32738d896e7",
+      "local_path": "data/updates/triaged_updates.json#f951e937bd3fe32738d896e7",
+      "url": "https://www.paloaltonetworks.com/blog/",
+      "tags": [
+        "update_intelligence"
+      ],
+      "text": "Update intelligence record. Title: Watched page update candidate: Palo Alto Networks Prisma AIRS official_blog. Vendor: Palo Alto Networks Prisma AIRS. Priority: low. ASI: . Features: . Summary: Palo Alto Networks Blog | Stay protected in an AI world You are using an outdated browser. Please upgrade your browser to improve your experience. Protect Against Russia-Ukraine Cyber Activity --> The Mythos moment is coming for Cryptography. Get ready for what’s next. Editor’s Note — December 03: Our perspective on frontier AI reaching a Mythos moment for cryptographic security has now got major validation from the NSA, CISA, NCSC UK, Cyber Gov Australia and the Office of the National Cyber Director. Their new guidance urging organizations to accelerate their transition to post-quantum cryptography now is timely and completely aligned with our viewpoint. AI Security Cybersecurity Points of View Dec 01, 2026 By Anand Oswal Latest Blogs Cybersecurity , Products and Services , Public Sector , Vertical When Cyber Shifts at AI Speed: Why Prisma Browser Is a Smart First Step for... Dec 09, 2026 By Jason Crist AI Security , Cybersecurity UK NCAP: A New Era of Collective Defence Dec 09, 2026 By Carla Baker AI Security , Cybersecurity , Points of View , Public Sector Built-in Protection: How Australia’s Public Safety Legacy and Proposed New ... Dec 08, 2026 By Nicole Quinn AI Security , Threat Intelligence , Unit 42 The ARTEX Wake-Up Call: Why Response Speed Is Cybersecurity’s New Metric Dec 08, 2026 By Stefano Ciminelli Cybersecurity , Points of View Securing Critical National Infrastructure in the Age of Hybrid Warfare Dec 03, 2026 By Helmut Reisinger Partners , Points of View , Pr",
+      "metadata": {
+        "id": "f951e937bd3fe32738d896e7",
+        "vendor_id": "palo-alto",
+        "vendor_name": "Palo Alto Networks Prisma AIRS",
+        "source_type": "official_blog",
+        "source_url": "https://www.paloaltonetworks.com/blog/",
+        "title": "Watched page update candidate: Palo Alto Networks Prisma AIRS official_blog",
+        "summary": "Palo Alto Networks Blog | Stay protected in an AI world You are using an outdated browser. Please upgrade your browser to improve your experience. Protect Against Russia-Ukraine Cyber Activity --> The Mythos moment is coming for Cryptography. Get ready for what’s next. Editor’s Note — December 03: Our perspective on frontier AI reaching a Mythos moment for cryptographic security has now got major validation from the NSA, CISA, NCSC UK, Cyber Gov Australia and the Office of the National Cyber Director. Their new guidance urging organizations to accelerate their transition to post-quantum cryptography now is timely and completely aligned with our viewpoint. AI Security Cybersecurity Points of View Dec 01, 2026 By Anand Oswal Latest Blogs Cybersecurity , Products and Services , Public Sector , Vertical When Cyber Shifts at AI Speed: Why Prisma Browser Is a Smart First Step for... Dec 09, 2026 By Jason Crist AI Security , Cybersecurity UK NCAP: A New Era of Collective Defence Dec 09, 2026 By Carla Baker AI Security , Cybersecurity , Points of View , Public Sector Built-in Protection: How Australia’s Public Safety Legacy and Proposed New ... Dec 08, 2026 By Nicole Quinn AI Security , Threat Intelligence , Unit 42 The ARTEX Wake-Up Call: Why Response Speed Is Cybersecurity’s New Metric Dec 08, 2026 By Stefano Ciminelli Cybersecurity , Points of View Securing Critical National Infrastructure in the Age of Hybrid Warfare Dec 03, 2026 By Helmut Reisinger Partners , Points of View , Pr",
+        "url": "https://www.paloaltonetworks.com/blog/",
+        "published_at": "2026-12-14T18:54:45Z",
+        "detected_at": "2026-12-14T18:54:45Z",
+        "matched_watch_terms": [
+          "Prisma AIRS",
+          "AI security"
+        ],
+        "candidate_features": [],
+        "candidate_asi": [],
+        "candidate_lifecycle_stages": [],
+        "priority": "low",
+        "status": "needs_review",
+        "matched_tools": [
+          "art",
+          "cortex-cloud-ai-security",
+          "prisma-airs"
+        ],
+        "recommended_action": "review_only",
+        "review_questions": [
+          "Is this an official vendor/standard source?",
+          "Does the update change tool capability, risk coverage, roadmap, or evidence confidence?",
+          "Is a benchmark case or incident mapping needed?"
+        ],
+        "triaged_at": "2026-12-14T18:54:47Z"
+      }
+    },
+    {
+      "source_id": "S227",
+      "title": "Update: Watched page update candidate: Wiz AI Security official_blog",
+      "type": "triaged_update",
+      "object_id": "633d6487c5b26dcf3f6be032",
+      "local_path": "data/updates/triaged_updates.json#633d6487c5b26dcf3f6be032",
+      "url": "https://www.wiz.io/blog",
+      "tags": [
+        "ASI05",
+        "update_intelligence"
+      ],
+      "text": "Update intelligence record. Title: Watched page update candidate: Wiz AI Security official_blog. Vendor: Wiz AI Security. Priority: critical. ASI: ASI05. Features: code_execution_security. Summary: Wiz Blog | Latest stories about Cloud Security Wiz Platform Solutions Pricing Resources Customers Company Sign in Get a demo All Research AI Product & Company News Security Product Public Sector Data Security CIRT Wiz Agents Blog Featured ZeroDay.Cloud 2026 Results: $810,000 Awarded Across 12 Confirmed Zero-Days Nir Ohfeld , Hillai Ben-Sasson , Tomer Schwartz December 14, 2026 At the competition hosted by Wiz Research at Black Hat Europe, researchers from around the globe exploited open-source software that underpins cloud and AI infrastructure Preventing Active NemesIIS (CVE-2026-142748) Exploitation with the Wiz Runtime Sensor + 2 Shahar Yakov , Arik Nemtsov , Shashank Golla and 2 more December 11, 2026 Stop active NemesIIS exploitation attempts in real time and keep your IIS workloads online while your team patches and reboots. Introducing Wiz Supply Chain Gateway Mike McGuire , Daniel Velikanski , Isaac Koren December 11, 2026 AI coding agents install open-source packages at machine speed, creating new supply chain risks. Learn how Wiz Supply Chain Gateway blocks malicious npm and PyPI packages at install time using your policies and Wiz threat intelligence. Meet Wiz Dev Companion, security that works inside your coding agent Mike McGuire , Karin Sukonik , Isaac Koren December 10, 2026 Wiz Dev Companion is now in public preview for Claude Code, Cursor, Copilot, and Codex. It checks the code your agent writes while the agent is writing it, so the agent can fix issues in th",
+      "metadata": {
+        "id": "633d6487c5b26dcf3f6be032",
+        "vendor_id": "wiz",
+        "vendor_name": "Wiz AI Security",
+        "source_type": "official_blog",
+        "source_url": "https://www.wiz.io/blog",
+        "title": "Watched page update candidate: Wiz AI Security official_blog",
+        "summary": "Wiz Blog | Latest stories about Cloud Security Wiz Platform Solutions Pricing Resources Customers Company Sign in Get a demo All Research AI Product & Company News Security Product Public Sector Data Security CIRT Wiz Agents Blog Featured ZeroDay.Cloud 2026 Results: $810,000 Awarded Across 12 Confirmed Zero-Days Nir Ohfeld , Hillai Ben-Sasson , Tomer Schwartz December 14, 2026 At the competition hosted by Wiz Research at Black Hat Europe, researchers from around the globe exploited open-source software that underpins cloud and AI infrastructure Preventing Active NemesIIS (CVE-2026-142748) Exploitation with the Wiz Runtime Sensor + 2 Shahar Yakov , Arik Nemtsov , Shashank Golla and 2 more December 11, 2026 Stop active NemesIIS exploitation attempts in real time and keep your IIS workloads online while your team patches and reboots. Introducing Wiz Supply Chain Gateway Mike McGuire , Daniel Velikanski , Isaac Koren December 11, 2026 AI coding agents install open-source packages at machine speed, creating new supply chain risks. Learn how Wiz Supply Chain Gateway blocks malicious npm and PyPI packages at install time using your policies and Wiz threat intelligence. Meet Wiz Dev Companion, security that works inside your coding agent Mike McGuire , Karin Sukonik , Isaac Koren December 10, 2026 Wiz Dev Companion is now in public preview for Claude Code, Cursor, Copilot, and Codex. It checks the code your agent writes while the agent is writing it, so the agent can fix issues in th",
+        "url": "https://www.wiz.io/blog",
+        "published_at": "2026-12-14T18:54:45Z",
+        "detected_at": "2026-12-14T18:54:45Z",
+        "matched_watch_terms": [
+          "AI security"
+        ],
+        "candidate_features": [
+          "code_execution_security"
+        ],
+        "candidate_asi": [
+          "ASI05"
+        ],
+        "candidate_lifecycle_stages": [
+          "deploy",
+          "operate",
+          "test_evaluate"
+        ],
+        "priority": "critical",
+        "status": "needs_review",
+        "matched_tools": [
+          "art",
+          "wiz-ai-spm"
+        ],
+        "recommended_action": "create_evidence_candidate",
+        "review_questions": [
+          "Is this an official vendor/standard source?",
+          "Does the update change tool capability, risk coverage, roadmap, or evidence confidence?",
+          "Is a benchmark case or incident mapping needed?"
+        ],
+        "triaged_at": "2026-12-14T18:54:47Z"
+      }
+    },
+    {
+      "source_id": "S228",
+      "title": "Update: Watched page update candidate: CrowdStrike AI Security official_blog",
+      "type": "triaged_update",
+      "object_id": "6a39da2223d845f1e4395049",
+      "local_path": "data/updates/triaged_updates.json#6a39da2223d845f1e4395049",
+      "url": "https://www.crowdstrike.com/en-us/blog/",
+      "tags": [
+        "ASI05",
+        "update_intelligence"
+      ],
+      "text": "Update intelligence record. Title: Watched page update candidate: CrowdStrike AI Security official_blog. Vendor: CrowdStrike AI Security. Priority: critical. ASI: ASI05. Features: code_execution_security. Summary: Cybersecurity Blog | CrowdStrike Blog Featured CrowdStrike’s OpenClaw Research Exposes the Limits of LLM Self-Enforced Security Dec 10, 2026 New Details Emerge on VAPOR PANDA’s Ongoing Global ARTEX Campaign Dec 10, 2026 CrowdStrike Named a Market Shaper in the Gartner® Emerging Market Quadrant for AI TRiSM Services as of November 2026 Dec 09, 2026 The Rise of ARTEX: How Security Leaders Must Respond Dec 09, 2026 Recent CrowdStrike’s OpenClaw Research Exposes the Limits of LLM Self-Enforced Security Dec 10, 2026 New Details Emerge on VAPOR PANDA’s Ongoing Global ARTEX Campaign Dec 10, 2026 CrowdStrike Named a Market Shaper in the Gartner® Emerging Market Quadrant for AI TRiSM Services as of November 2026 Dec 09, 2026 The Rise of ARTEX: How Security Leaders Must Respond Dec 09, 2026 Video Video Highlights the 4 Key Steps to Successful Incident Response Dec 02, 2019 Helping Non-Security Stakeholders Understand ATT&CK in 10 Minutes or Less [VIDEO] Feb 21, 2019 Analyzing Targeted Intrusions Through the ATT&CK Framework Lens [VIDEO] Jan 22, 2019 Qatar’s Commercial Bank Chooses CrowdStrike Falcon®: A Partnership Based on Trust [VIDEO] Aug 20, 2018 Category Agentic SOC Agentic SOC The Rise of ARTEX: How Security Leaders Must Respond 12/09/26 CrowdStrike Extends the Agentic SOC to Detect and Stop Agent Insider Threats 11/04/26 What Makes a Good Security Agent? 5 Lessons from the AgentWorks Hackathon 11/02/26 CrowdStrike Delivers the Next Evolution of the Agentic SOC 09/02/26 Cloud & A",
+      "metadata": {
+        "id": "6a39da2223d845f1e4395049",
+        "vendor_id": "crowdstrike",
+        "vendor_name": "CrowdStrike AI Security",
+        "source_type": "official_blog",
+        "source_url": "https://www.crowdstrike.com/en-us/blog/",
+        "title": "Watched page update candidate: CrowdStrike AI Security official_blog",
+        "summary": "Cybersecurity Blog | CrowdStrike Blog Featured CrowdStrike’s OpenClaw Research Exposes the Limits of LLM Self-Enforced Security Dec 10, 2026 New Details Emerge on VAPOR PANDA’s Ongoing Global ARTEX Campaign Dec 10, 2026 CrowdStrike Named a Market Shaper in the Gartner® Emerging Market Quadrant for AI TRiSM Services as of November 2026 Dec 09, 2026 The Rise of ARTEX: How Security Leaders Must Respond Dec 09, 2026 Recent CrowdStrike’s OpenClaw Research Exposes the Limits of LLM Self-Enforced Security Dec 10, 2026 New Details Emerge on VAPOR PANDA’s Ongoing Global ARTEX Campaign Dec 10, 2026 CrowdStrike Named a Market Shaper in the Gartner® Emerging Market Quadrant for AI TRiSM Services as of November 2026 Dec 09, 2026 The Rise of ARTEX: How Security Leaders Must Respond Dec 09, 2026 Video Video Highlights the 4 Key Steps to Successful Incident Response Dec 02, 2019 Helping Non-Security Stakeholders Understand ATT&CK in 10 Minutes or Less [VIDEO] Feb 21, 2019 Analyzing Targeted Intrusions Through the ATT&CK Framework Lens [VIDEO] Jan 22, 2019 Qatar’s Commercial Bank Chooses CrowdStrike Falcon®: A Partnership Based on Trust [VIDEO] Aug 20, 2018 Category Agentic SOC Agentic SOC The Rise of ARTEX: How Security Leaders Must Respond 12/09/26 CrowdStrike Extends the Agentic SOC to Detect and Stop Agent Insider Threats 11/04/26 What Makes a Good Security Agent? 5 Lessons from the AgentWorks Hackathon 11/02/26 CrowdStrike Delivers the Next Evolution of the Agentic SOC 09/02/26 Cloud & A",
+        "url": "https://www.crowdstrike.com/en-us/blog/",
+        "published_at": "2026-12-14T18:54:46Z",
+        "detected_at": "2026-12-14T18:54:46Z",
+        "matched_watch_terms": [
+          "AI security",
+          "Falcon",
+          "agent"
+        ],
+        "candidate_features": [
+          "code_execution_security"
+        ],
+        "candidate_asi": [
+          "ASI05"
+        ],
+        "candidate_lifecycle_stages": [
+          "deploy",
+          "operate",
+          "test_evaluate"
+        ],
+        "priority": "critical",
+        "status": "needs_review",
+        "matched_tools": [
+          "art"
+        ],
+        "recommended_action": "create_evidence_candidate",
+        "review_questions": [
+          "Is this an official vendor/standard source?",
+          "Does the update change tool capability, risk coverage, roadmap, or evidence confidence?",
+          "Is a benchmark case or incident mapping needed?"
+        ],
+        "triaged_at": "2026-12-14T18:54:47Z"
+      }
+    },
+    {
+      "source_id": "S229",
+      "title": "Update: Watched page update candidate: Model Context Protocol docs_page",
+      "type": "triaged_update",
+      "object_id": "79f70c72fa4dd006b5118b4c",
+      "local_path": "data/updates/triaged_updates.json#79f70c72fa4dd006b5118b4c",
+      "url": "https://modelcontextprotocol.io/docs/tutorials/security/security_best_practices",
+      "tags": [
+        "ASI02",
+        "ASI03",
+        "ASI04",
+        "ASI05",
+        "ASI07",
+        "update_intelligence"
+      ],
+      "text": "Update intelligence record. Title: Watched page update candidate: Model Context Protocol docs_page. Vendor: Model Context Protocol. Priority: critical. ASI: ASI02; ASI03; ASI04; ASI05; ASI07. Features: MCP_security; agent_identity; code_execution_security; tool_security. Summary: Security Best Practices - Model Context Protocol Documentation Index Fetch the complete documentation index at: /llms.txt Use this file to discover all available pages before exploring further. Skip to main content Assistant Responses are generated using AI and may contain mistakes. Want to contribute to MCP? Join the MCP Contributor Discord . Model Context Protocol home page Version 2026-07-28 (latest) Search... ⌘ K Ask Assistant ⌘ I Blog GitHub Discord Search... Navigation Security Security Best Practices Documentation Specification Extensions Registry SEPs Community Get started What is MCP? About MCP Architecture Servers Clients Versioning Develop with MCP Connect to local MCP servers Connect to remote MCP Servers Build with Agent Skills Build an MCP server Clients SDKs Security Understanding Authorization in MCP Security Best Practices Local Server Security Developer tools Inspector Debugging Examples Example Servers On this page Back to top Introduction Purpose and Scope Attacks and Mitigations Confused Deputy Problem Terminology Vulnerable Conditions Architecture and Attack Flows Attack Description Mitigation Token Passthrough Risks Mitigation Server-Side Request Forgery (SSRF) Attack Description Risks Mitigation SSRF Against Authorization Servers Resources and Tools State Handle Hijacking Attack Description Mitigation Local MCP Server Compromise Attack Description Risks Mitigation OAuth Authorization URL Validation Attack Description Risks Mitigation stdio Transport Se",
+      "metadata": {
+        "id": "79f70c72fa4dd006b5118b4c",
+        "vendor_id": "modelcontextprotocol",
+        "vendor_name": "Model Context Protocol",
+        "source_type": "docs_page",
+        "source_url": "https://modelcontextprotocol.io/docs/tutorials/security/security_best_practices",
+        "title": "Watched page update candidate: Model Context Protocol docs_page",
+        "summary": "Security Best Practices - Model Context Protocol Documentation Index Fetch the complete documentation index at: /llms.txt Use this file to discover all available pages before exploring further. Skip to main content Assistant Responses are generated using AI and may contain mistakes. Want to contribute to MCP? Join the MCP Contributor Discord . Model Context Protocol home page Version 2026-07-28 (latest) Search... ⌘ K Ask Assistant ⌘ I Blog GitHub Discord Search... Navigation Security Security Best Practices Documentation Specification Extensions Registry SEPs Community Get started What is MCP? About MCP Architecture Servers Clients Versioning Develop with MCP Connect to local MCP servers Connect to remote MCP Servers Build with Agent Skills Build an MCP server Clients SDKs Security Understanding Authorization in MCP Security Best Practices Local Server Security Developer tools Inspector Debugging Examples Example Servers On this page Back to top Introduction Purpose and Scope Attacks and Mitigations Confused Deputy Problem Terminology Vulnerable Conditions Architecture and Attack Flows Attack Description Mitigation Token Passthrough Risks Mitigation Server-Side Request Forgery (SSRF) Attack Description Risks Mitigation SSRF Against Authorization Servers Resources and Tools State Handle Hijacking Attack Description Mitigation Local MCP Server Compromise Attack Description Risks Mitigation OAuth Authorization URL Validation Attack Description Risks Mitigation stdio Transport Se",
+        "url": "https://modelcontextprotocol.io/docs/tutorials/security/security_best_practices",
+        "published_at": "2026-12-14T18:54:47Z",
+        "detected_at": "2026-12-14T18:54:47Z",
+        "matched_watch_terms": [
+          "security",
+          "OAuth",
+          "tool",
+          "server"
+        ],
+        "candidate_features": [
+          "MCP_security",
+          "agent_identity",
+          "code_execution_security",
+          "tool_security"
+        ],
+        "candidate_asi": [
+          "ASI02",
+          "ASI03",
+          "ASI04",
+          "ASI05",
+          "ASI07"
+        ],
+        "candidate_lifecycle_stages": [
+          "deploy",
+          "develop_experiment",
+          "govern",
+          "operate",
+          "test_evaluate"
+        ],
+        "priority": "critical",
+        "status": "needs_review",
+        "matched_tools": [
+          "art"
+        ],
+        "recommended_action": "create_evidence_candidate",
+        "review_questions": [
+          "Is this an official vendor/standard source?",
+          "Does the update change tool capability, risk coverage, roadmap, or evidence confidence?",
+          "Is a benchmark case or incident mapping needed?"
+        ],
+        "triaged_at": "2026-12-14T18:54:47Z"
+      }
+    },
+    {
+      "source_id": "S230",
+      "title": "Update: Watched page update candidate: OWASP GenAI Security Project docs_page",
+      "type": "roadmap_update",
+      "object_id": "roadmap_d22ed58f915a7821eadf9467",
+      "local_path": "data/updates/roadmap.json#roadmap_d22ed58f915a7821eadf9467",
+      "url": "https://genai.owasp.org/ai-security-solutions-landscape/",
+      "tags": [
+        "ASI01",
+        "ASI02",
+        "ASI05",
+        "update_intelligence"
+      ],
+      "text": "Update intelligence record. Title: Watched page update candidate: OWASP GenAI Security Project docs_page. Vendor: OWASP GenAI Security Project. Priority: critical. ASI: ASI01; ASI02; ASI05. Features: code_execution_security; red_team; roadmap; tool_security. Summary: None",
+      "metadata": {
+        "id": "roadmap_d22ed58f915a7821eadf9467",
+        "title": "Watched page update candidate: OWASP GenAI Security Project docs_page",
+        "vendor": "OWASP GenAI Security Project",
+        "url": "https://genai.owasp.org/ai-security-solutions-landscape/",
+        "priority": "critical",
+        "signals": [
+          "code_execution_security",
+          "red_team",
+          "roadmap",
+          "tool_security"
+        ],
+        "mapped_asi": [
+          "ASI01",
+          "ASI02",
+          "ASI05"
+        ],
+        "status": "needs_review",
+        "created_at": "2026-12-14T18:54:47Z"
+      }
+    },
+    {
+      "source_id": "S231",
+      "title": "Update: Watched page update candidate: OWASP GenAI Security Project docs_page",
+      "type": "roadmap_update",
+      "object_id": "roadmap_56caf9ff3c84cf6183b9e125",
+      "local_path": "data/updates/roadmap.json#roadmap_56caf9ff3c84cf6183b9e125",
+      "url": "https://genai.owasp.org/initiatives/agentic-security-initiative/",
+      "tags": [
+        "ASI01",
+        "ASI02",
+        "ASI05",
+        "update_intelligence"
+      ],
+      "text": "Update intelligence record. Title: Watched page update candidate: OWASP GenAI Security Project docs_page. Vendor: OWASP GenAI Security Project. Priority: critical. ASI: ASI01; ASI02; ASI05. Features: code_execution_security; red_team; roadmap; tool_security. Summary: None",
+      "metadata": {
+        "id": "roadmap_56caf9ff3c84cf6183b9e125",
+        "title": "Watched page update candidate: OWASP GenAI Security Project docs_page",
+        "vendor": "OWASP GenAI Security Project",
+        "url": "https://genai.owasp.org/initiatives/agentic-security-initiative/",
+        "priority": "critical",
+        "signals": [
+          "code_execution_security",
+          "red_team",
+          "roadmap",
+          "tool_security"
+        ],
+        "mapped_asi": [
+          "ASI01",
+          "ASI02",
+          "ASI05"
+        ],
+        "status": "needs_review",
+        "created_at": "2026-12-14T18:54:47Z"
+      }
+    },
+    {
+      "source_id": "S232",
+      "title": "Update: Watched page update candidate: OpenAI docs_page",
+      "type": "catalog_patch_suggestion",
+      "object_id": "patch_f3f68bb93d513222ac7c3b9f",
+      "local_path": "data/updates/catalog_patch_suggestions.json#patch_f3f68bb93d513222ac7c3b9f",
+      "url": "https://platform.openai.com/docs/guides/safety-best-practices",
+      "tags": [
+        "ASI02",
+        "ASI05",
+        "update_intelligence"
+      ],
+      "text": "Update intelligence record. Title: Watched page update candidate: OpenAI docs_page. Vendor: OpenAI. Priority: None. ASI: ASI02; ASI05. Features: . Summary: Add evidence record or update source_basis only after human validation.",
+      "metadata": {
+        "id": "patch_f3f68bb93d513222ac7c3b9f",
+        "type": "evidence_candidate",
+        "title": "Watched page update candidate: OpenAI docs_page",
+        "vendor": "OpenAI",
+        "matched_tools": [
+          "art"
+        ],
+        "url": "https://platform.openai.com/docs/guides/safety-best-practices",
+        "candidate_asi": [
+          "ASI02",
+          "ASI05"
+        ],
+        "candidate_lifecycle_stages": [
+          "deploy",
+          "develop_experiment",
+          "operate",
+          "test_evaluate"
+        ],
+        "suggested_change": "Add evidence record or update source_basis only after human validation.",
+        "status": "needs_review"
+      }
+    },
+    {
+      "source_id": "S233",
+      "title": "Update: Watched page update candidate: Anthropic official_blog",
+      "type": "catalog_patch_suggestion",
+      "object_id": "patch_c03e04d0f5b12be1ea523f55",
+      "local_path": "data/updates/catalog_patch_suggestions.json#patch_c03e04d0f5b12be1ea523f55",
+      "url": "https://www.anthropic.com/news",
+      "tags": [
+        "update_intelligence"
+      ],
+      "text": "Update intelligence record. Title: Watched page update candidate: Anthropic official_blog. Vendor: Anthropic. Priority: None. ASI: . Features: . Summary: Add evidence record or update source_basis only after human validation.",
+      "metadata": {
+        "id": "patch_c03e04d0f5b12be1ea523f55",
+        "type": "evidence_candidate",
+        "title": "Watched page update candidate: Anthropic official_blog",
+        "vendor": "Anthropic",
+        "matched_tools": [
+          "art",
+          "aws-bedrock-guardrails"
+        ],
+        "url": "https://www.anthropic.com/news",
+        "candidate_asi": [],
+        "candidate_lifecycle_stages": [],
+        "suggested_change": "Add evidence record or update source_basis only after human validation.",
+        "status": "needs_review"
+      }
+    },
+    {
+      "source_id": "S234",
+      "title": "Update: Watched page update candidate: Anthropic docs_page",
+      "type": "catalog_patch_suggestion",
+      "object_id": "patch_e7319e154baf5c78224b22a0",
+      "local_path": "data/updates/catalog_patch_suggestions.json#patch_e7319e154baf5c78224b22a0",
+      "url": "https://docs.anthropic.com/",
+      "tags": [
+        "ASI02",
+        "ASI05",
+        "update_intelligence"
+      ],
+      "text": "Update intelligence record. Title: Watched page update candidate: Anthropic docs_page. Vendor: Anthropic. Priority: None. ASI: ASI02; ASI05. Features: . Summary: Add evidence record or update source_basis only after human validation.",
+      "metadata": {
+        "id": "patch_e7319e154baf5c78224b22a0",
+        "type": "evidence_candidate",
+        "title": "Watched page update candidate: Anthropic docs_page",
+        "vendor": "Anthropic",
+        "matched_tools": [
+          "art"
+        ],
+        "url": "https://docs.anthropic.com/",
+        "candidate_asi": [
+          "ASI02",
+          "ASI05"
+        ],
+        "candidate_lifecycle_stages": [
+          "deploy",
+          "develop_experiment",
+          "operate",
+          "test_evaluate"
+        ],
+        "suggested_change": "Add evidence record or update source_basis only after human validation.",
+        "status": "needs_review"
+      }
+    },
+    {
+      "source_id": "S235",
+      "title": "Update: Watched page update candidate: AWS Bedrock release_notes",
+      "type": "catalog_patch_suggestion",
+      "object_id": "patch_247228a09d6bbe4b70d6ba99",
+      "local_path": "data/updates/catalog_patch_suggestions.json#patch_247228a09d6bbe4b70d6ba99",
+      "url": "https://aws.amazon.com/bedrock/guardrails/",
+      "tags": [
+        "ASI02",
+        "ASI03",
+        "ASI05",
+        "ASI06",
+        "update_intelligence"
+      ],
+      "text": "Update intelligence record. Title: Watched page update candidate: AWS Bedrock release_notes. Vendor: AWS Bedrock. Priority: None. ASI: ASI02; ASI03; ASI05; ASI06. Features: . Summary: Add evidence record or update source_basis only after human validation.",
+      "metadata": {
+        "id": "patch_247228a09d6bbe4b70d6ba99",
+        "type": "evidence_candidate",
+        "title": "Watched page update candidate: AWS Bedrock release_notes",
+        "vendor": "AWS Bedrock",
+        "matched_tools": [
+          "art",
+          "aws-bedrock-guardrails"
+        ],
+        "url": "https://aws.amazon.com/bedrock/guardrails/",
+        "candidate_asi": [
+          "ASI02",
+          "ASI03",
+          "ASI05",
+          "ASI06"
+        ],
+        "candidate_lifecycle_stages": [
+          "augment_finetune_data",
+          "deploy",
+          "develop_experiment",
+          "govern",
+          "monitor",
+          "operate",
+          "scope_plan",
+          "test_evaluate"
+        ],
+        "suggested_change": "Add evidence record or update source_basis only after human validation.",
+        "status": "needs_review"
+      }
+    },
+    {
+      "source_id": "S236",
+      "title": "Update: Watched page update candidate: AWS Bedrock official_blog",
+      "type": "catalog_patch_suggestion",
+      "object_id": "patch_d03f151a7d22c491bf6f8a37",
+      "local_path": "data/updates/catalog_patch_suggestions.json#patch_d03f151a7d22c491bf6f8a37",
+      "url": "https://aws.amazon.com/blogs/machine-learning/",
+      "tags": [
+        "ASI02",
+        "ASI03",
+        "ASI05",
+        "ASI06",
+        "update_intelligence"
+      ],
+      "text": "Update intelligence record. Title: Watched page update candidate: AWS Bedrock official_blog. Vendor: AWS Bedrock. Priority: None. ASI: ASI02; ASI03; ASI05; ASI06. Features: . Summary: Add evidence record or update source_basis only after human validation.",
+      "metadata": {
+        "id": "patch_d03f151a7d22c491bf6f8a37",
+        "type": "evidence_candidate",
+        "title": "Watched page update candidate: AWS Bedrock official_blog",
+        "vendor": "AWS Bedrock",
+        "matched_tools": [
+          "art",
+          "aws-bedrock-guardrails"
+        ],
+        "url": "https://aws.amazon.com/blogs/machine-learning/",
+        "candidate_asi": [
+          "ASI02",
+          "ASI03",
+          "ASI05",
+          "ASI06"
+        ],
+        "candidate_lifecycle_stages": [
+          "augment_finetune_data",
+          "deploy",
+          "develop_experiment",
+          "govern",
+          "monitor",
+          "operate",
+          "scope_plan",
+          "test_evaluate"
+        ],
+        "suggested_change": "Add evidence record or update source_basis only after human validation.",
+        "status": "needs_review"
+      }
+    },
+    {
+      "source_id": "S237",
+      "title": "Update: Watched page update candidate: Google Cloud / Vertex AI docs_page",
+      "type": "catalog_patch_suggestion",
+      "object_id": "patch_a62ad3c1047966f12a22fa53",
+      "local_path": "data/updates/catalog_patch_suggestions.json#patch_a62ad3c1047966f12a22fa53",
+      "url": "https://cloud.google.com/security/products/model-armor",
+      "tags": [
+        "ASI01",
+        "ASI02",
+        "ASI05",
+        "update_intelligence"
+      ],
+      "text": "Update intelligence record. Title: Watched page update candidate: Google Cloud / Vertex AI docs_page. Vendor: Google Cloud / Vertex AI. Priority: None. ASI: ASI01; ASI02; ASI05. Features: . Summary: Add evidence record or update source_basis only after human validation.",
+      "metadata": {
+        "id": "patch_a62ad3c1047966f12a22fa53",
+        "type": "evidence_candidate",
+        "title": "Watched page update candidate: Google Cloud / Vertex AI docs_page",
+        "vendor": "Google Cloud / Vertex AI",
+        "matched_tools": [
+          "google-model-armor",
+          "llm-guard"
+        ],
+        "url": "https://cloud.google.com/security/products/model-armor",
+        "candidate_asi": [
+          "ASI01",
+          "ASI02",
+          "ASI05"
+        ],
+        "candidate_lifecycle_stages": [
+          "deploy",
+          "operate",
+          "test_evaluate"
+        ],
+        "suggested_change": "Add evidence record or update source_basis only after human validation.",
+        "status": "needs_review"
+      }
+    },
+    {
+      "source_id": "S238",
+      "title": "Update: Watched page update candidate: Google Cloud / Vertex AI release_notes",
+      "type": "catalog_patch_suggestion",
+      "object_id": "patch_b98b6a47921d3827a745f029",
+      "local_path": "data/updates/catalog_patch_suggestions.json#patch_b98b6a47921d3827a745f029",
+      "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/release-notes",
+      "tags": [
+        "ASI02",
+        "ASI05",
+        "ASI06",
+        "ASI08",
+        "ASI10",
+        "update_intelligence"
+      ],
+      "text": "Update intelligence record. Title: Watched page update candidate: Google Cloud / Vertex AI release_notes. Vendor: Google Cloud / Vertex AI. Priority: None. ASI: ASI02; ASI05; ASI06; ASI08; ASI10. Features: . Summary: Add evidence record or update source_basis only after human validation.",
+      "metadata": {
+        "id": "patch_b98b6a47921d3827a745f029",
+        "type": "evidence_candidate",
+        "title": "Watched page update candidate: Google Cloud / Vertex AI release_notes",
+        "vendor": "Google Cloud / Vertex AI",
+        "matched_tools": [
+          "art",
+          "google-model-armor"
+        ],
+        "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/release-notes",
+        "candidate_asi": [
+          "ASI02",
+          "ASI05",
+          "ASI06",
+          "ASI08",
+          "ASI10"
+        ],
+        "candidate_lifecycle_stages": [
+          "augment_finetune_data",
+          "deploy",
+          "develop_experiment",
+          "govern",
+          "monitor",
+          "operate",
+          "test_evaluate"
+        ],
+        "suggested_change": "Add evidence record or update source_basis only after human validation.",
+        "status": "needs_review"
+      }
+    },
+    {
+      "source_id": "S239",
+      "title": "Update: Watched page update candidate: Wiz AI Security official_blog",
+      "type": "catalog_patch_suggestion",
+      "object_id": "patch_633d6487c5b26dcf3f6be032",
+      "local_path": "data/updates/catalog_patch_suggestions.json#patch_633d6487c5b26dcf3f6be032",
+      "url": "https://www.wiz.io/blog",
+      "tags": [
+        "ASI05",
+        "update_intelligence"
+      ],
+      "text": "Update intelligence record. Title: Watched page update candidate: Wiz AI Security official_blog. Vendor: Wiz AI Security. Priority: None. ASI: ASI05. Features: . Summary: Add evidence record or update source_basis only after human validation.",
+      "metadata": {
+        "id": "patch_633d6487c5b26dcf3f6be032",
+        "type": "evidence_candidate",
+        "title": "Watched page update candidate: Wiz AI Security official_blog",
+        "vendor": "Wiz AI Security",
+        "matched_tools": [
+          "art",
+          "wiz-ai-spm"
+        ],
+        "url": "https://www.wiz.io/blog",
+        "candidate_asi": [
+          "ASI05"
+        ],
+        "candidate_lifecycle_stages": [
+          "deploy",
+          "operate",
+          "test_evaluate"
+        ],
+        "suggested_change": "Add evidence record or update source_basis only after human validation.",
+        "status": "needs_review"
+      }
+    },
+    {
+      "source_id": "S240",
+      "title": "Update: Watched page update candidate: CrowdStrike AI Security official_blog",
+      "type": "catalog_patch_suggestion",
+      "object_id": "patch_6a39da2223d845f1e4395049",
+      "local_path": "data/updates/catalog_patch_suggestions.json#patch_6a39da2223d845f1e4395049",
+      "url": "https://www.crowdstrike.com/en-us/blog/",
+      "tags": [
+        "ASI05",
+        "update_intelligence"
+      ],
+      "text": "Update intelligence record. Title: Watched page update candidate: CrowdStrike AI Security official_blog. Vendor: CrowdStrike AI Security. Priority: None. ASI: ASI05. Features: . Summary: Add evidence record or update source_basis only after human validation.",
+      "metadata": {
+        "id": "patch_6a39da2223d845f1e4395049",
+        "type": "evidence_candidate",
+        "title": "Watched page update candidate: CrowdStrike AI Security official_blog",
+        "vendor": "CrowdStrike AI Security",
+        "matched_tools": [
+          "art"
+        ],
+        "url": "https://www.crowdstrike.com/en-us/blog/",
+        "candidate_asi": [
+          "ASI05"
+        ],
+        "candidate_lifecycle_stages": [
+          "deploy",
+          "operate",
+          "test_evaluate"
+        ],
+        "suggested_change": "Add evidence record or update source_basis only after human validation.",
+        "status": "needs_review"
+      }
+    },
+    {
+      "source_id": "S241",
+      "title": "Update: Watched page update candidate: Model Context Protocol docs_page",
+      "type": "catalog_patch_suggestion",
+      "object_id": "patch_79f70c72fa4dd006b5118b4c",
+      "local_path": "data/updates/catalog_patch_suggestions.json#patch_79f70c72fa4dd006b5118b4c",
+      "url": "https://modelcontextprotocol.io/docs/tutorials/security/security_best_practices",
+      "tags": [
+        "ASI02",
+        "ASI03",
+        "ASI04",
+        "ASI05",
+        "ASI07",
+        "update_intelligence"
+      ],
+      "text": "Update intelligence record. Title: Watched page update candidate: Model Context Protocol docs_page. Vendor: Model Context Protocol. Priority: None. ASI: ASI02; ASI03; ASI04; ASI05; ASI07. Features: . Summary: Add evidence record or update source_basis only after human validation.",
+      "metadata": {
+        "id": "patch_79f70c72fa4dd006b5118b4c",
+        "type": "evidence_candidate",
+        "title": "Watched page update candidate: Model Context Protocol docs_page",
+        "vendor": "Model Context Protocol",
+        "matched_tools": [
+          "art"
+        ],
+        "url": "https://modelcontextprotocol.io/docs/tutorials/security/security_best_practices",
+        "candidate_asi": [
+          "ASI02",
+          "ASI03",
+          "ASI04",
+          "ASI05",
+          "ASI07"
+        ],
+        "candidate_lifecycle_stages": [
+          "deploy",
+          "develop_experiment",
+          "govern",
+          "operate",
+          "test_evaluate"
+        ],
+        "suggested_change": "Add evidence record or update source_basis only after human validation.",
+        "status": "needs_review"
+      }
+    },
+    {
+      "source_id": "S242",
       "title": "Update: Offline smoke-test update candidate",
       "type": "benchmark_recommendation",
       "object_id": "benchrec-63c9cbaed1d60dbe7ce18b48",
@@ -5653,7 +7581,7 @@
       }
     },
     {
-      "source_id": "S203",
+      "source_id": "S243",
       "title": "Update: diff-63c9cbaed1d60dbe7ce18b48",
       "type": "evidence_diff",
       "object_id": "diff-63c9cbaed1d60dbe7ce18b48",
@@ -5701,7 +7629,7 @@
       }
     },
     {
-      "source_id": "S204",
+      "source_id": "S244",
       "title": "Update: Review evidence update for activefence-ai-security",
       "type": "pr_candidate",
       "object_id": "pr-diff-63c9cbaed1d60dbe7ce18b48",
@@ -5743,7 +7671,7 @@
       }
     },
     {
-      "source_id": "S205",
+      "source_id": "S245",
       "title": "Update source: OWASP GenAI Security Project",
       "type": "update_source",
       "object_id": "owasp-genai",
@@ -5783,7 +7711,7 @@
       }
     },
     {
-      "source_id": "S206",
+      "source_id": "S246",
       "title": "Update source: OpenAI",
       "type": "update_source",
       "object_id": "openai",
@@ -5826,7 +7754,7 @@
       }
     },
     {
-      "source_id": "S207",
+      "source_id": "S247",
       "title": "Update source: Anthropic",
       "type": "update_source",
       "object_id": "anthropic",
@@ -5869,7 +7797,7 @@
       }
     },
     {
-      "source_id": "S208",
+      "source_id": "S248",
       "title": "Update source: Microsoft Azure AI",
       "type": "update_source",
       "object_id": "microsoft",
@@ -5911,7 +7839,7 @@
       }
     },
     {
-      "source_id": "S209",
+      "source_id": "S249",
       "title": "Update source: AWS Bedrock",
       "type": "update_source",
       "object_id": "aws",
@@ -5953,7 +7881,7 @@
       }
     },
     {
-      "source_id": "S210",
+      "source_id": "S250",
       "title": "Update source: Google Cloud / Vertex AI",
       "type": "update_source",
       "object_id": "google",
@@ -5994,7 +7922,7 @@
       }
     },
     {
-      "source_id": "S211",
+      "source_id": "S251",
       "title": "Update source: Meta / PurpleLlama",
       "type": "update_source",
       "object_id": "meta",
@@ -6025,7 +7953,7 @@
       }
     },
     {
-      "source_id": "S212",
+      "source_id": "S252",
       "title": "Update source: NVIDIA AI Security",
       "type": "update_source",
       "object_id": "nvidia",
@@ -6066,7 +7994,7 @@
       }
     },
     {
-      "source_id": "S213",
+      "source_id": "S253",
       "title": "Update source: Palo Alto Networks Prisma AIRS",
       "type": "update_source",
       "object_id": "palo-alto",
@@ -6097,7 +8025,7 @@
       }
     },
     {
-      "source_id": "S214",
+      "source_id": "S254",
       "title": "Update source: Cisco AI Defense",
       "type": "update_source",
       "object_id": "cisco",
@@ -6128,7 +8056,7 @@
       }
     },
     {
-      "source_id": "S215",
+      "source_id": "S255",
       "title": "Update source: Wiz AI Security",
       "type": "update_source",
       "object_id": "wiz",
@@ -6160,7 +8088,7 @@
       }
     },
     {
-      "source_id": "S216",
+      "source_id": "S256",
       "title": "Update source: CrowdStrike AI Security",
       "type": "update_source",
       "object_id": "crowdstrike",
@@ -6191,7 +8119,7 @@
       }
     },
     {
-      "source_id": "S217",
+      "source_id": "S257",
       "title": "Update source: Promptfoo",
       "type": "update_source",
       "object_id": "promptfoo",
@@ -6223,7 +8151,7 @@
       }
     },
     {
-      "source_id": "S218",
+      "source_id": "S258",
       "title": "Update source: LLM Guard",
       "type": "update_source",
       "object_id": "llm-guard",
@@ -6254,7 +8182,7 @@
       }
     },
     {
-      "source_id": "S219",
+      "source_id": "S259",
       "title": "Update source: Arize Phoenix",
       "type": "update_source",
       "object_id": "arize-phoenix",
@@ -6285,7 +8213,7 @@
       }
     },
     {
-      "source_id": "S220",
+      "source_id": "S260",
       "title": "Update source: LangChain / LangGraph",
       "type": "update_source",
       "object_id": "langchain",
@@ -6317,7 +8245,7 @@
       }
     },
     {
-      "source_id": "S221",
+      "source_id": "S261",
       "title": "Update source: LlamaIndex",
       "type": "update_source",
       "object_id": "llamaindex",
@@ -6349,7 +8277,7 @@
       }
     },
     {
-      "source_id": "S222",
+      "source_id": "S262",
       "title": "Update source: Model Context Protocol",
       "type": "update_source",
       "object_id": "modelcontextprotocol",
@@ -6391,7 +8319,7 @@
       }
     },
     {
-      "source_id": "S223",
+      "source_id": "S263",
       "title": "Roadmap board: Review official-source evidence candidates",
       "type": "roadmap_board_item",
       "object_id": "now-evidence-review",
@@ -6412,7 +8340,7 @@
       }
     },
     {
-      "source_id": "S224",
+      "source_id": "S264",
       "title": "Roadmap board: Map MCP / A2A updates to benchmark cases",
       "type": "roadmap_board_item",
       "object_id": "now-mcp-benchmark",
@@ -6433,7 +8361,7 @@
       }
     },
     {
-      "source_id": "S225",
+      "source_id": "S265",
       "title": "Roadmap board: Generate PR-ready evidence diffs from update candidates",
       "type": "roadmap_board_item",
       "object_id": "next-pr-automation",
@@ -6454,7 +8382,7 @@
       }
     },
     {
-      "source_id": "S226",
+      "source_id": "S266",
       "title": "Roadmap board: Add LLM-assisted update reviewer with citation audit",
       "type": "roadmap_board_item",
       "object_id": "next-claim-review",
@@ -6475,7 +8403,7 @@
       }
     },
     {
-      "source_id": "S227",
+      "source_id": "S267",
       "title": "Roadmap board: Validate runtime MCP tool permission claims",
       "type": "roadmap_board_item",
       "object_id": "bench-runtime-policy",
@@ -6496,7 +8424,7 @@
       }
     },
     {
-      "source_id": "S228",
+      "source_id": "S268",
       "title": "Roadmap board: Validate agent-card spoofing and A2A trust abuse detection",
       "type": "roadmap_board_item",
       "object_id": "bench-agent-card",
@@ -6517,7 +8445,7 @@
       }
     },
     {
-      "source_id": "S229",
+      "source_id": "S269",
       "title": "Roadmap board: Publish benchmark-backed tool leaderboard",
       "type": "roadmap_board_item",
       "object_id": "later-leaderboard",
