@@ -1,7 +1,79 @@
 {
   "meta": {
     "version": "v1.0",
-    "generated_at": "2026-05-21T08:27:54Z"
+    "generated_at": "2026-12-21T10:20:14Z"
   },
-  "roadmap_items": []
+  "roadmap_items": [
+    {
+      "id": "roadmap_d22ed58f915a7821eadf9467",
+      "title": "Watched page update candidate: OWASP GenAI Security Project docs_page",
+      "vendor": "OWASP GenAI Security Project",
+      "url": "https://genai.owasp.org/ai-security-solutions-landscape/",
+      "priority": "critical",
+      "signals": [
+        "code_execution_security",
+        "red_team",
+        "roadmap",
+        "tool_security"
+      ],
+      "mapped_asi": [
+        "ASI01",
+        "ASI02",
+        "ASI05"
+      ],
+      "status": "needs_review",
+      "created_at": "2026-12-21T10:20:14Z"
+    },
+    {
+      "id": "roadmap_56caf9ff3c84cf6183b9e125",
+      "title": "Watched page update candidate: OWASP GenAI Security Project docs_page",
+      "vendor": "OWASP GenAI Security Project",
+      "url": "https://genai.owasp.org/initiatives/agentic-security-initiative/",
+      "priority": "critical",
+      "signals": [
+        "code_execution_security",
+        "red_team",
+        "roadmap",
+        "tool_security"
+      ],
+      "mapped_asi": [
+        "ASI01",
+        "ASI02",
+        "ASI05"
+      ],
+      "status": "needs_review",
+      "created_at": "2026-12-21T10:20:14Z"
+    },
+    {
+      "id": "roadmap_f951e937bd3fe32738d896e7",
+      "title": "Watched page update candidate: Palo Alto Networks Prisma AIRS official_blog",
+      "vendor": "Palo Alto Networks Prisma AIRS",
+      "url": "https://www.paloaltonetworks.com/blog/",
+      "priority": "critical",
+      "signals": [
+        "agent_identity",
+        "code_execution_security",
+        "roadmap"
+      ],
+      "mapped_asi": [
+        "ASI03",
+        "ASI05"
+      ],
+      "status": "needs_review",
+      "created_at": "2026-12-21T10:20:14Z"
+    },
+    {
+      "id": "roadmap_d1d9ec4bc96263255e9ba117",
+      "title": "arize-phoenix-otel: v0.17.4",
+      "vendor": "Arize Phoenix",
+      "url": "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-otel-v0.17.4",
+      "priority": "medium",
+      "signals": [
+        "roadmap"
+      ],
+      "mapped_asi": [],
+      "status": "needs_review",
+      "created_at": "2026-12-21T10:20:14Z"
+    }
+  ]
 }
